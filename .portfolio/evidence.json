@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Authenticated GitHub Actions snapshot",
-  "checkedAt": "2026-11-28T12:07:50.753Z",
+  "checkedAt": "2026-11-29T12:21:04.784Z",
   "timeMeaning": "Snapshot content changed at this time; unchanged checks do not create commits.",
   "results": [
     {
@@ -83,7 +83,7 @@
       ],
       "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/c21ea8a8486a5c352607e95649e14f08957c0e7a",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/46022361015",
+      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/46153681601",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -112,32 +112,32 @@
     {
       "name": "YYYH",
       "status": "success",
-      "sha": "2c2259f6b797f0bb679243ec3e63a2d409d0804b",
-      "message": "feat(blogger): protected draft-only editorial workflow\n\n* feat(blogger): add manual draft-only publisher guarded by OAuth\n\n* feat(blogger): add manually approved draft workflow\n\n* docs(blogger): document OAuth secrets and safe editorial approval",
-      "commitDate": "2026-11-15T11:23:52Z",
+      "sha": "caa8c7d12e038097f999f7d1ab1fd332c1e74e7d",
+      "message": "fix: stop Blogger audit after rate limiting and report incomplete coverage",
+      "commitDate": "2026-11-29T03:46:41Z",
       "files": [
         {
-          "name": ".github/workflows/blogger-drafts-manual.yml",
-          "status": "added",
-          "additions": 37,
+          "name": ".github/workflows/blogger-health.yml",
+          "status": "modified",
+          "additions": 2,
           "deletions": 0
         },
         {
-          "name": "docs/BLOGGER_DRAFTS_SETUP.md",
-          "status": "added",
-          "additions": 30,
-          "deletions": 0
+          "name": "scripts/blogger_health.py",
+          "status": "modified",
+          "additions": 32,
+          "deletions": 6
         },
         {
-          "name": "scripts/blogger_draft.py",
+          "name": "scripts/test_blogger_health.py",
           "status": "added",
-          "additions": 78,
+          "additions": 49,
           "deletions": 0
         }
       ],
-      "url": "https://github.com/vishwasaithalz/YYYH/commit/2c2259f6b797f0bb679243ec3e63a2d409d0804b",
-      "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/46142220672",
+      "url": "https://github.com/vishwasaithalz/YYYH/commit/caa8c7d12e038097f999f7d1ab1fd332c1e74e7d",
+      "ci": "failure",
+      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/46260599401",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
