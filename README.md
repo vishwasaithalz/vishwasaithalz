@@ -64,7 +64,6 @@
 <a href="#vx-chat">💬 CHAT</a> ·
 <a href="#vx-terminal">⌨️ TERMINAL</a> ·
 <a href="#vx-arcade">🕹️ ARCADE</a> ·
-<a href="#vx-engineering">🧪 ENGINEERING PROJECTS</a> ·
 <a href="#vx-contact">💌 CONTACT</a>
 </p>
 <sub>Original interactive features open at their linked destinations. This page is the visual index.</sub>
@@ -334,24 +333,6 @@ Each clip depicts the project's theme. Graphics do not represent live security f
 <details><summary>Open the original orbital artwork</summary>
 <img src="assets/karma-orbit.svg" width="75%" alt="Original Vishwas Aithal orbit art" />
 </details>
-
-<a id="vx-engineering"></a>
-### 🧪 Six live Vishwas Aithal engineering labs
-
-Six independent Vercel workbenches with source code, automated tests and daily HTTP checks. These are educational and engineering prototypes, **not** production security guarantees or measured performance achievements.
-
-| Project | Live demo | Source and tests |
-|:--|:--|:--|
-| **SentinelPulse** | [Security lab](https://karma-sentinelpulse.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/SentinelPulse) |
-| **SERPMatrix** | [SEO lab](https://karma-serpmatrix.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/SERPMatrix) |
-| **CloudHardener** | [Kubernetes lab](https://karma-cloudhardener.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/CloudHardener) |
-| **ApexVitals** | [Performance lab](https://karma-apexvitals.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/ApexVitals) |
-| **ZeroAuth** | [Passkey lab](https://karma-zeroauth.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/ZeroAuth) |
-| **Spectra UI** | [Accessibility lab](https://karma-spectra-ui.vercel.app/) | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects/SpectraUI) |
-
-[Explore all six project folders](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/projects) · [Live uptime checks](https://github.com/vishwasaithalz/AI-Automation-Lab/actions/workflows/karma-live-endpoints.yml) · [30 public GitHub research references](https://github.com/vishwasaithalz/AI-Automation-Lab/blob/main/projects/REFERENCE_ATLAS.md)
-
-Six opt-in source-level enhancements now extend the original labs: bounded security event batches, SEO structure checks, read-only Kubernetes policy findings, gzip estimates, passkey counter review and accessible palette comparisons. These are testable software functions, not claims that all features are available in hosted interfaces.
 
 <a id="vx-contact"></a>
 ## 💌 11 / SEND A MESSAGE
