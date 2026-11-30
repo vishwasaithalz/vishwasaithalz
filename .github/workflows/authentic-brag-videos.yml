@@ -1,0 +1,39 @@
+name: Authentic Brag YouTube Documentaries
+on:
+  push:
+    branches:
+      - video/authentic-brag-documentaries-20261130
+    paths:
+      - 'tools/authentic-brag/**'
+      - '.github/workflows/authentic-brag-videos.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  create-authentic-videos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install capture and video dependencies
+        run: |
+          python -m pip install pillow numpy playwright edge-tts
+          python -m playwright install --with-deps chromium
+          ffmpeg -version | head -1
+      - name: Capture actual NetMirror, Blogger and GitHub browser pages and render three 1080p videos
+        run: python tools/authentic-brag/produce.py
+      - name: Inspect outputs
+        if: always()
+        run: |
+          find authentic-brag-output -type f -name '*.mp4' -exec sh -c 'echo "$1"; ffprobe -v error -show_entries format=duration,size -of default=noprint_wrappers=1 "$1"' _ {} \;
+      - name: Upload authentic original captures and finished videos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: authentic-brag-youtube-videos
+          path: authentic-brag-output/
+          retention-days: 7
+          if-no-files-found: error
