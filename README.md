@@ -30,7 +30,7 @@ I build browser-based security training, practical automation, and entertainment
 | Build | What you can inspect | Open |
 | :-- | :-- | :-- |
 | **NetMirror** | Movie, TV, and anime discovery product | [Live site](https://netmirror.fit/) · [Source is private](https://github.com/vishwasaithalz/Netmirror) |
-| **CyberLab** | Interactive defensive simulator with ten topics, a Final Quiz, and fictional threat exercises | [Public source](https://github.com/vishwasaithalz/CyberPlayground/tree/main/simulator) · [CyberPlayground tools](https://cyber-playground-nu.vercel.app/) |
+| **CyberLab** | Interactive defensive simulator with ten topics, a Final Quiz, and fictional threat exercises | [Live CyberLab](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/) · [Public source](https://github.com/vishwasaithalz/CyberPlayground/tree/main/simulator) · [CyberPlayground tools](https://cyber-playground-nu.vercel.app/) |
 | **AI Automation Lab** | Reproducible workflows and the Quora Answer Studio source | [Repository](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Quora assistant](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/quora-assistant) |
 
 **Also explore:** [LogSentry](https://github.com/vishwasaithalz/LogSentry) for offline Windows event triage · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) for offline HTTP header review · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) for the original blog.
