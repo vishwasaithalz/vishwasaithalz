@@ -486,3 +486,48 @@ body.vx-universe.vx-overload .vx-screen-icons .vx-d-icon:after{
  body.vx-universe.vx-museum .window{max-width:100%;min-width:0}
  body.vx-universe.vx-museum .vx-archive-cabinet{width:100%;max-width:100%}
 }
+
+/* Amber Rain: shared art direction for the existing Overload and Museum interfaces. */
+body.vx-universe.vx-overload,body.vx-universe.vx-museum{
+ --rain-amber:#e7aa55;--rain-ivory:#f1dfb9;--rain-indigo:#273454;
+ background:radial-gradient(ellipse at 82% -9%,#35446a85,transparent 43%),radial-gradient(ellipse at 5% 42%,#b8772d33,transparent 48%),repeating-linear-gradient(110deg,#91a8de08 0 1px,transparent 1px 17px),#11141b;
+ color:var(--rain-ivory);
+}
+body.vx-universe.vx-overload{
+ --bg:#11141b;--panel:#242026;--inset:#141722;--border:#9e7447;--hi:#ffd18b;--mint:#edb969;--text:#f1dfb9;--dim:#c4b9aa;--button:#38303a;--pink:#c19ad2;--shade:#0b0d12;
+}
+body.vx-universe.vx-museum{
+ --bg:#11141b;--surface:#25232b;--panel:#302a30;--ink:#f1dfb9;--muted:#c4b9aa;--lime:#edb969;--edge:#9e7447;--accent:#ffd18b;--shadow:#0b0d12;
+}
+body.vx-universe.vx-overload .vx-global-nav,body.vx-universe.vx-museum .vx-global-nav,
+body.vx-universe.vx-overload .top,body.vx-universe.vx-museum .boot{
+ background:linear-gradient(100deg,#1c1b23,#29252d 65%,#263452);
+ border-bottom-color:#ac7946;color:#f1dfb9;
+}
+body.vx-universe.vx-overload .vx-global-nav a,body.vx-universe.vx-museum .vx-global-nav a,
+body.vx-universe.vx-overload .window,body.vx-universe.vx-museum .window,
+body.vx-universe.vx-museum #archive .card{
+ border-color:#997449;box-shadow:inset 0 1px #f8dfaa20,4px 6px 0 #0a0b10a8;
+}
+body.vx-universe.vx-overload .window>.titlebar,body.vx-universe.vx-museum .window>.titlebar,
+body.vx-universe.vx-overload .window>.bar,body.vx-universe.vx-museum .window>.bar,
+body.vx-universe.vx-overload .surface-title,body.vx-universe.vx-museum .surface-title{
+ background:linear-gradient(95deg,#513927,#302a36 65%,#26385c)!important;color:#fff1cf!important;
+}
+body.vx-universe.vx-overload button,body.vx-universe.vx-museum button,
+body.vx-universe.vx-overload .button,body.vx-universe.vx-museum .btn{
+ border-color:#9e7447;color:#f1dfb9;background-color:#383039;
+}
+body.vx-universe.vx-overload button:focus-visible,body.vx-universe.vx-museum button:focus-visible,
+body.vx-universe.vx-overload a:focus-visible,body.vx-universe.vx-museum a:focus-visible{
+ outline-color:#ffd18b;
+}
+body.vx-universe.vx-overload .vx-monitor-glass,body.vx-universe.vx-museum .vx-archive-cabinet{
+ box-shadow:inset 0 0 48px #d38e322a,0 15px 32px #0506098c;
+}
+body.vx-universe.vx-overload .vx-workbench,body.vx-universe.vx-museum .vx-archive-foyer{
+ border-color:#a27a4c;box-shadow:0 20px 50px #05060b99,inset 0 1px #fff0c332;
+}
+@media(prefers-reduced-motion:reduce){
+ body.vx-universe.vx-overload,body.vx-universe.vx-museum{background-attachment:scroll}
+}
