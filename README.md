@@ -2,18 +2,18 @@
 <!-- VISHWAS.EXE UNIFIED THEME START -->
 <div align="center">
 
-# 💾 VISHWAS AITHAL // BOOTDISK 1995
+# 💾 VISHWAS AITHAL // BOOTDISK
 
-### BOOTDISK 1995 · VISHWAS.EXE · SYSTEM ONLINE
+### BOOTDISK · VISHWAS.EXE · SYSTEM ONLINE
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="70%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK 1995 experience." /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="70%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK experience." /></a></p>
 
 ### [▶ PRESS START · BOOT THE COMPUTER](https://vishwasaithalz.github.io/vishwasaithalz/)
 
 **[🎮 ARCADE](https://vishwasaithalz.github.io/vishwasaithalz/arcade/) · [🖥️ OVERLOAD](https://vishwasaithalz.github.io/vishwasaithalz/overload/) · [📼 INTERNET MUSEUM](https://vishwasaithalz.github.io/vishwasaithalz/museum/) · [💾 MEMORY OS](https://vishwasaithalz.github.io/vishwasaithalz/memory/)**
 
 </div>
-<p align="center"><strong>VISHWAS AITHAL / PSYCHKARMA AFTER HOURS</strong><br/><sub>BOOTDISK 1995 | 2000s gamer | 2013 Blogger | Security and software now</sub></p>
+<p align="center"><strong>VISHWAS AITHAL / PSYCHKARMA AFTER HOURS</strong><br/><sub>BOOTDISK | 2000s gamer | 2013 Blogger | Security and software now</sub></p>
 <p align="center">
 <a href="https://vishwasaithalz.github.io/vishwasaithalz/"><strong>▶ PRESS START / BOOT THE COMPUTER</strong></a> &nbsp;·&nbsp;
 <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><strong>🎮 PLAY THE ARCADE</strong></a> &nbsp;·&nbsp;
