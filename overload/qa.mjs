@@ -111,16 +111,22 @@ const immersiveStyle=join(root,'assets/brand/immersive.css');
 if(!existsSync(immersiveStyle))err('immersive.css','missing original UI stylesheet');
 else for(const token of ['.vx-workbench','.vx-archive-foyer','prefers-reduced-motion'])if(!readFileSync(immersiveStyle,'utf8').includes(token))err('immersive.css','missing '+token);
 
-const heroCandidates=['assets/brand/vishwas-exe-main.svg','assets/brand/afterhours-cybercafe.svg'];
-const activeHero=heroCandidates.find(name=>readme.includes(name));
-if(!activeHero)err('README.md','missing visible approved original hero asset');
-else{
- const asset=join(root,activeHero),art=existsSync(asset)?readFileSync(asset,'utf8'):'';
- if(!art.includes('<svg ')||!art.includes('</svg>'))err(activeHero,'missing or malformed SVG envelope');
- if(!art.includes('VISHWAS')||!art.includes('Aithal'))err(activeHero,'personal identity missing');
- if(!art.includes('prefers-reduced-motion'))err(activeHero,'motion fallback missing');
- if(/<script\b|\bonload\s*=|\bonerror\s*=|\b(?:href|src)\s*=\s*["']https?:|url\(\s*["']?https?:/i.test(art))err(activeHero,'unsafe external or executable SVG content');
+const heroPath='assets/midnight-pixel/hero.png';
+if(!readme.includes('src="'+heroPath+'"'))err('README.md','missing midnight pixel hero');
+if(!existsSync(join(root,heroPath)))err(heroPath,'missing hero file');
+else {
+ const png=readFileSync(join(root,heroPath));
+ if(png.subarray(0,8).toString('hex')!=='89504e470d0a1a0a')err(heroPath,'invalid PNG signature');
 }
+for(const slug of ['projects','arcade','museum','connect']){
+ const path='assets/midnight-pixel/'+slug+'.svg';
+ if(!readme.includes('src="'+path+'"')||!existsSync(join(root,path))){err(path,'launcher missing');continue}
+ const art=readFileSync(join(root,path),'utf8');
+ if(!art.includes('<svg ')||!art.includes('</svg>'))err(path,'malformed SVG');
+ if(/<script\b|\bonload\s*=|\bonerror\s*=|\b(?:href|src)\s*=\s*["']https?:/i.test(art))err(path,'unsafe SVG content');
+}
+if(/mailto:|[\w.+-]+@[\w.-]+\.[a-z]{2,}/i.test(readme))err('README.md','direct email exposed');
+if(/<details\b[^>]*\bopen\b/i.test(readme))err('README.md','drawer must start closed');
 for(const needed of ['overload/','overload/game-room.html','overload/network.html','overload/capsule.html','overload/tracker.html'])
  if(!readme.includes(needed))err('README.md','required public link missing: '+needed);
 if(/Build-Journal|nostalgia-karma-dashboard|karma-cloudflare-ops/.test(readme))err('README.md','private repository name disclosed');

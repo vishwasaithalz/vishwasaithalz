@@ -25,6 +25,9 @@
 <details>
 <summary><strong>Explore the archive</strong></summary>
 
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover.svg" width="49%" alt="Open the Overload computer" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover.svg" width="49%" alt="Open the Internet museum" /></a>
+
 [Overload computer](https://vishwasaithalz.github.io/vishwasaithalz/overload/) · [Internet museum](https://vishwasaithalz.github.io/vishwasaithalz/museum/) · [Memory OS](https://vishwasaithalz.github.io/vishwasaithalz/memory/)
 
 [Snake](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake) · [Pinball](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball) · [Bonus games](https://vishwasaithalz.github.io/vishwasaithalz/overload/game-room.html) · [Tracker studio](https://vishwasaithalz.github.io/vishwasaithalz/overload/tracker.html)
