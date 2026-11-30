@@ -99,7 +99,7 @@ else{
 const readme=readFileSync(join(root,'README.md'),'utf8');
 if(/[\u2013\u2014\u2015]| - /.test(readme))err('README.md','visible dash punctuation');
 if(/\/labs\//.test(readme))err('README.md','retired standalone demo link present');
-for(const key of ['assets/brand/overload-workbench-cover.svg','assets/brand/museum-archive-cover.svg']){
+for(const key of ['assets/brand/overload-workbench-cover-cd.png','assets/brand/museum-archive-cover-cd.png']){
  if(!readme.includes(key)||!existsSync(join(root,key)))err('README.md','immersive cover missing: '+key);
 }
 for(const asset of ['assets/brand/new-tabs.js','assets/brand/immersive.js']){
@@ -111,9 +111,13 @@ const immersiveStyle=join(root,'assets/brand/immersive.css');
 if(!existsSync(immersiveStyle))err('immersive.css','missing original UI stylesheet');
 else for(const token of ['.vx-workbench','.vx-archive-foyer','prefers-reduced-motion'])if(!readFileSync(immersiveStyle,'utf8').includes(token))err('immersive.css','missing '+token);
 
-const heroCandidates=['assets/brand/vishwas-exe-main.svg','assets/brand/afterhours-cybercafe.svg'];
+const heroCandidates=['assets/brand/vishwas-exe-main.svg','assets/brand/afterhours-cybercafe.svg','assets/brand/afterhours-cybercafe-cd.png'];
 const activeHero=heroCandidates.find(name=>readme.includes(name));
 if(!activeHero)err('README.md','missing visible approved original hero asset');
+else if(activeHero.endsWith('.png')){
+ const asset=join(root,activeHero);
+ if(!existsSync(asset)||readFileSync(asset).subarray(0,8).toString('hex')!=='89504e470d0a1a0a')err(activeHero,'missing or invalid PNG');
+}
 else{
  const asset=join(root,activeHero),art=existsSync(asset)?readFileSync(asset,'utf8'):'';
  if(!art.includes('<svg ')||!art.includes('</svg>'))err(activeHero,'missing or malformed SVG envelope');

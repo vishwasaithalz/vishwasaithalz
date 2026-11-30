@@ -6,7 +6,7 @@
 
 ### BOOTDISK 1995 · VISHWAS.EXE · SYSTEM ONLINE
 
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe.svg" width="100%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK 1995 experience." /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="100%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK 1995 experience." /></a>
 
 ### [▶ PRESS START · BOOT THE COMPUTER](https://vishwasaithalz.github.io/vishwasaithalz/)
 
@@ -143,7 +143,7 @@ Public homepages were inspected in a browser on 2026-11-06. A working landing pa
 
 ## 💥 EXTRA PACK 02 / THE OVERLOAD COMPUTER
 
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover.svg" width="100%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover-cd.png" width="100%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a>
 
 The after-school PC, now with more buttons than anyone reasonably needs. **This expansion contains playable original Minesweeper and Pong, a working pixel painting canvas with PNG export, a playful PC parts selector, a safe terminal, a visual-only defrag toy, a retro BIOS boot screen, an XP-style fake welcome screen, an original screensaver and user-triggered synthesized boot tones.**
 
@@ -186,7 +186,7 @@ The after-school PC, now with more buttons than anyone reasonably needs. **This 
 
 ## 🏛️ BONUS DISC / THE INTERNET MUSEUM
 
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover.svg" width="100%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover-cd.png" width="100%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a>
 
 **102 memory files, seven collections, two playable mini-games and four desktop themes.** Open the archive, search for classic software and cartoons, collect favorites locally or find the secret keyboard Easter egg. It is a tribute to the PC culture that shaped my curiosity, not an installer archive.
 
@@ -364,7 +364,7 @@ Each clip depicts the project's theme. Graphics do not represent live security f
 **Verified owner supplied social destinations:** [X: @vishwasaithalz](https://x.com/vishwasaithalz) · [LinkedIn](https://www.linkedin.com/in/vishwas-aithal/) · [Quora](https://www.quora.com/profile/Vishwasaithal) · [YouTube](https://www.youtube.com/@vishwasaithalz)
 
 
-<a href="mailto:vishwas.ptv@gmail.com"><img src="assets/karma-comms.svg" width="100%" alt="Animated Vishwas Aithal communications console. Click to email for collaboration." /></a>
+<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="100%" alt="Animated Vishwas Aithal communications console. Click to connect on LinkedIn." /></a>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/vishwas-aithal"><img src="assets/nav/linkedin.svg" width="31%" alt="Open LinkedIn" /></a>
