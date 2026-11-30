@@ -22,6 +22,19 @@
 <a href="https://vishwasaithal.ai.studio/"><strong>🌐 PORTFOLIO</strong></a>
 </p>
 <!-- VISHWAS.EXE UNIFIED THEME END -->
+
+## START HERE / THREE BUILDS
+
+I build browser-based security training, practical automation, and entertainment discovery products. The retro computer above is the story behind the work; these are the projects to open first.
+
+| Build | What you can inspect | Open |
+| :-- | :-- | :-- |
+| **NetMirror** | Movie, TV, and anime discovery product | [Live site](https://netmirror.fit/) · [Source is private](https://github.com/vishwasaithalz/Netmirror) |
+| **CyberLab** | Interactive defensive simulator with ten topics, a Final Quiz, and fictional threat exercises | [Public source](https://github.com/vishwasaithalz/CyberPlayground/tree/main/simulator) · [CyberPlayground tools](https://cyber-playground-nu.vercel.app/) |
+| **AI Automation Lab** | Reproducible workflows and the Quora Answer Studio source | [Repository](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Quora assistant](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/quora-assistant) |
+
+**Also explore:** [LogSentry](https://github.com/vishwasaithalz/LogSentry) for offline Windows event triage · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) for offline HTTP header review · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) for the original blog.
+
 <p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/vishwas-boot.gif" width="100%" alt="Original animated CRT boot sequence, from early Windows through Blogger to Vishwas Aithal’s engineering workspace. Open the interactive BOOTDISK computer." /></a></p>
 <p align="center"><sub><strong>▶ BOOT REPLAY</strong> · The animation plays in the profile; interactive era controls, original games and the terminal open on GitHub Pages.</sub></p>
 
@@ -111,14 +124,14 @@ Still curious. Still building. Still pressing every button.
 
 **Six real shortcuts, six distinct personalities.** These icons open public source code or working demos, not decorative dead ends.
 
-<p align="center">
+<details>\n<summary><strong>Open the full six-project icon gallery</strong></summary>\n\n<p align="center">
 <a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="48%" alt="LogSentry, open defensive Windows event project" /></a>
 <a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="48%" alt="Recon Lite, open public security signals demo" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="48%" alt="AI Automation Lab, open reproducible workflow project" /></a>
 <a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="48%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
 <a href="https://yyyh-phi.vercel.app"><img src="assets/amber-readme/tiles-yyyh.svg" width="48%" alt="YinYangYoHackers, open the public learning site" /></a>
 <a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/tiles-karma-ops.svg" width="48%" alt="Vishwas Aithal Ops, open the portfolio workshop" /></a>
-</p>
+</p>\n\n</details>
 
 <details>
 <summary><strong>🧪 Show the technical details and source links</strong></summary>
