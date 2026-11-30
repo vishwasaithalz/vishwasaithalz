@@ -119,7 +119,7 @@ async def main():
                 cmd=["ffmpeg","-y","-loglevel","error","-loop","1","-framerate",str(FPS),"-i",frame]
                 if hasvoice:cmd+=["-i",narration]
                 cmd+=["-stream_loop","-1","-i",bedfile]
-                video=f"scale=2000:1125,crop=1920:1080:x='40+15*sin(t/5)':y='22+9*cos(t/6)',format=yuv420p,fade=t=in:st=0:d=.35,fade=t=out:st={SECONDS-.35}:d=.35[v]"
+                video=f"scale=2000:1125,crop=1920:1080:x='40+15*sin(t/5)':y='22+9*cos(t/6)',format=yuv420p,fade=t=in:st=0:d=0.35,fade=t=out:st={SECONDS-.35}:d=0.35[v]"
                 audio=("[1:a]volume=1.7,apad,atrim=duration=18[voice];[2:a]volume=.10,atrim=duration=18[bg];[voice][bg]amix=inputs=2:duration=first[a]" if hasvoice else "[1:a]volume=.16,atrim=duration=18[a]")
                 cmd+=["-filter_complex",video+";"+audio,"-map","[v]","-map","[a]","-t",str(SECONDS),"-r",str(FPS),"-c:v","libx264","-preset","veryfast","-crf","23","-c:a","aac","-b:a","128k","-movflags","+faststart",out]
                 try:run(*cmd);clips.append(out)
