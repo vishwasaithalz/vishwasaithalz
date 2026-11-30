@@ -1,0 +1,61 @@
+name: Kokoro Master Narrated Videos
+on:
+  push:
+    branches:
+      - video/authentic-brag-documentaries-20261130
+    paths:
+      - studio/kokoro_master.py
+      - .github/workflows/kokoro-master.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free speech synthesis tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq espeak-ng ffmpeg
+          python -m pip install -U pip
+          python -m pip install 'numpy<3' soundfile scipy kokoro-onnx
+      - name: Download official Kokoro ONNX model and voices
+        run: |
+          mkdir -p models
+          curl -fL --retry 3 --retry-delay 3 -o models/kokoro-v1.0.int8.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/kokoro-v1.0.int8.onnx
+          curl -fL --retry 3 --retry-delay 3 -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.1/voices-v1.0.bin
+          test $(stat -c%s models/kokoro-v1.0.int8.onnx) -gt 50000000
+          test $(stat -c%s models/voices-v1.0.bin) -gt 10000000
+      - name: Retrieve authentic screenshots previously recorded from live websites
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p input
+          gh run download 46372637437 --repo ${{ github.repository }} -n authentic-brag-youtube-videos --dir input
+          test -f input/netmirror/scene_01.jpg
+          test -f input/yinyangyo/scene_01.jpg
+          test -f input/github/scene_01.jpg
+      - name: Generate natural narration and remix all three videos
+        run: python studio/kokoro_master.py
+      - name: Verify actual exported videos are present
+        run: |
+          test -f kokoro-master-output/netmirror/netmirror_KOKORO_NARRATED_1080P.mp4
+          test -f kokoro-master-output/yinyangyo/yinyangyo_KOKORO_NARRATED_1080P.mp4
+          test -f kokoro-master-output/github/github_KOKORO_NARRATED_1080P.mp4
+          cat kokoro-master-output/QC_REPORT.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: KARMA-KOKORO-MASTER-VIDEOS
+          path: |
+            kokoro-master-output/*/*.mp4
+            kokoro-master-output/*/narration-script.json
+            kokoro-master-output/QC_REPORT.json
+          retention-days: 7
+          if-no-files-found: warn
