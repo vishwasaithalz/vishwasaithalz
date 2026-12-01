@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkedAt": "2026-11-30T14:12:50.877105+00:00",
+  "checkedAt": "2026-12-01T21:49:05.256766+00:00",
   "method": "HTTP GET + expected page text from GitHub Actions; not a browser or full functional test",
   "checks": [
     {
