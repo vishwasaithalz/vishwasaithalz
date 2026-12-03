@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Authenticated GitHub Actions snapshot",
-  "checkedAt": "2026-12-01T21:46:58.468Z",
+  "checkedAt": "2026-12-03T02:53:15.830Z",
   "timeMeaning": "Snapshot content changed at this time; unchanged checks do not create commits.",
   "results": [
     {
@@ -41,7 +41,7 @@
       ],
       "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/205d0069749533ef66f7f5acceb5f9da84912e95",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/46518992224",
+      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/46774312592",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -82,8 +82,8 @@
         }
       ],
       "url": "https://github.com/vishwasaithalz/YYYH/commit/32db6e5ce3969e4b2ae7efd4f3d051e06ee5b4d2",
-      "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/46748777608",
+      "ci": "failure",
+      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47020817890",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
