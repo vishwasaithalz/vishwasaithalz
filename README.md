@@ -274,6 +274,8 @@ The GitHub graph powers this animation. The clickable Snake game has keyboard co
 
 **Two windows. One weird little corner of the internet.** Ask the timeline about the 2013 blog, or type a command in a pretend DOS prompt. Both actually respond in the browser.
 
+<sub>Prefer the code to the games? <a href="#vx-engineering">OPEN THE ENGINEERING NOTES</a>.</sub>
+
 <p align="center">
 <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/karma-live-chat.svg" width="48%" alt="Open the scripted interactive archive chat" /></a>
 <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/karma-terminal-launcher.svg" width="48%" alt="Open the interactive simulated DOS terminal" /></a>
@@ -290,6 +292,7 @@ The GitHub graph powers this animation. The clickable Snake game has keyboard co
 
 ---
 
+<a id="vx-engineering"></a>
 ## 🛠️ 06 / BEHIND THE SCREEN
 
 **Built to be explored. Built to be checked.** No fake badges or imaginary hacks.
