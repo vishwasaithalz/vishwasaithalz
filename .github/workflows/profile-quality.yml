@@ -33,7 +33,7 @@ jobs:
           readme = Path('README.md').read_text(encoding='utf-8')
           # Only public web/profile source files. No direct personal email on pages.
           public_pages = [Path('README.md'), *Path('.').rglob('*.html')]
-          email_pattern = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}')
+          email_pattern = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
           for public_file in public_pages:
               if 'node_modules' in public_file.parts:
                   continue
