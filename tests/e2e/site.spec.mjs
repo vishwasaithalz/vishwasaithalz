@@ -237,3 +237,25 @@ test('Original six GIF cards retain source links and aligned arrows',async({page
   await expect(link).toHaveAttribute('rel',/noopener/);
  }
 });
+
+test('Public pages do not expose email links or text', async ({page})=>{
+ for(const path of ['/', '/arcade/', '/memory/', '/museum/', '/overload/']){
+  await page.goto(base+path,{waitUntil:'domcontentloaded'});
+  expect(await page.locator('a[href^="mailto:"]').count(),'No direct email links on '+path).toBe(0);
+  const shown=await page.locator('body').innerText();
+  expect(shown,'No visible personal email addresses on '+path).not.toMatch(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/);
+ }
+});
+
+test('Shared navigation is legible and has comfortable tap targets',async({page})=>{
+ await page.setViewportSize({width:390,height:844});
+ for(const path of ['/arcade/','/memory/','/museum/','/overload/']){
+  await page.goto(base+path,{waitUntil:'domcontentloaded'});
+  const metrics=await page.locator('.vx-global-nav .vx-links a').first().evaluate(el=>({
+   height:el.getBoundingClientRect().height,
+   fontSize:parseFloat(getComputedStyle(el).fontSize)
+  }));
+  expect(metrics.height,'Navigation target height '+path).toBeGreaterThanOrEqual(43);
+  expect(metrics.fontSize,'Navigation text size '+path).toBeGreaterThanOrEqual(11);
+ }
+});
