@@ -1,26 +1,26 @@
 {
   "version": 1,
   "source": "Authenticated GitHub Actions snapshot",
-  "checkedAt": "2026-12-04T04:40:48.558Z",
+  "checkedAt": "2026-12-05T12:24:57.018Z",
   "timeMeaning": "Snapshot content changed at this time; unchanged checks do not create commits.",
   "results": [
     {
       "name": "LogSentry",
       "status": "success",
-      "sha": "6b1e7dc6f578dd870a4c8897dc899eac7883d9fd",
-      "message": "Correct README navigation wording",
-      "commitDate": "2026-11-30T14:12:25Z",
+      "sha": "c32f49b1bf2bd1ff77428ca53043d66f88127fba",
+      "message": "docs: show verified LogSentry synthetic-event CLI demo",
+      "commitDate": "2026-12-05T05:48:28Z",
       "files": [
         {
           "name": "README.md",
           "status": "modified",
-          "additions": 1,
-          "deletions": 1
+          "additions": 17,
+          "deletions": 0
         }
       ],
-      "url": "https://github.com/vishwasaithalz/LogSentry/commit/6b1e7dc6f578dd870a4c8897dc899eac7883d9fd",
+      "url": "https://github.com/vishwasaithalz/LogSentry/commit/c32f49b1bf2bd1ff77428ca53043d66f88127fba",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/LogSentry/actions/runs/46436378978",
+      "ciUrl": "https://github.com/vishwasaithalz/LogSentry/actions/runs/47485693959",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -28,20 +28,20 @@
     {
       "name": "AI-Automation-Lab",
       "status": "success",
-      "sha": "205d0069749533ef66f7f5acceb5f9da84912e95",
-      "message": "Correct README navigation wording",
-      "commitDate": "2026-11-30T14:12:27Z",
+      "sha": "f1719900a893c27be3e4eac91ba4357aa0452430",
+      "message": "docs: record verified reel render and separate pending AI GPU milestones",
+      "commitDate": "2026-12-05T06:58:26Z",
       "files": [
         {
-          "name": "README.md",
+          "name": "docs/AI_VIDEO_LAB_MASTER_PLAN.md",
           "status": "modified",
-          "additions": 1,
-          "deletions": 1
+          "additions": 11,
+          "deletions": 5
         }
       ],
-      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/205d0069749533ef66f7f5acceb5f9da84912e95",
+      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/f1719900a893c27be3e4eac91ba4357aa0452430",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47040064417",
+      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47491646016",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -49,20 +49,20 @@
     {
       "name": "CyberPlayground",
       "status": "success",
-      "sha": "d49fd85212e39df813dcd939093442528076fe3d",
-      "message": "Link public CyberLab simulator",
-      "commitDate": "2026-11-30T14:17:21Z",
+      "sha": "2cff3ace7955638cb7fdc1800dca3c2704036796",
+      "message": "fix: render real line breaks before guidelines (#7)",
+      "commitDate": "2026-12-04T13:58:49Z",
       "files": [
         {
-          "name": "simulator/README.md",
+          "name": "index.html",
           "status": "modified",
-          "additions": 1,
+          "additions": 3,
           "deletions": 1
         }
       ],
-      "url": "https://github.com/vishwasaithalz/CyberPlayground/commit/d49fd85212e39df813dcd939093442528076fe3d",
+      "url": "https://github.com/vishwasaithalz/CyberPlayground/commit/2cff3ace7955638cb7fdc1800dca3c2704036796",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/CyberPlayground/actions/runs/46437292394",
+      "ciUrl": "https://github.com/vishwasaithalz/CyberPlayground/actions/runs/47349118959",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -70,20 +70,32 @@
     {
       "name": "YYYH",
       "status": "success",
-      "sha": "9819f9eeb95e0660a2c72c72fc10dace12d2224d",
-      "message": "ci: reduce Blogger daily audit load",
-      "commitDate": "2026-12-03T17:23:39Z",
+      "sha": "c75f4c08893dfd535c89e75c316fb734ee76576d",
+      "message": "Make YYYH keyboard shortcuts respect focused fields and modifiers (#16)\n\n* fix: classify global shortcuts without intercepting browser commands\n\n* fix: honor Cmd or Ctrl K in fields and ignore modified letter keys\n\n* test: verify search shortcuts and preserve browser commands",
+      "commitDate": "2026-12-04T13:52:24Z",
       "files": [
         {
-          "name": ".github/workflows/blogger-health.yml",
+          "name": "scripts/test-suite.ts",
           "status": "modified",
-          "additions": 3,
-          "deletions": 3
+          "additions": 37,
+          "deletions": 0
+        },
+        {
+          "name": "src/App.tsx",
+          "status": "modified",
+          "additions": 10,
+          "deletions": 11
+        },
+        {
+          "name": "src/utils/keyboardShortcuts.ts",
+          "status": "added",
+          "additions": 16,
+          "deletions": 0
         }
       ],
-      "url": "https://github.com/vishwasaithalz/YYYH/commit/9819f9eeb95e0660a2c72c72fc10dace12d2224d",
+      "url": "https://github.com/vishwasaithalz/YYYH/commit/c75f4c08893dfd535c89e75c316fb734ee76576d",
       "ci": "failure",
-      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47266931788",
+      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47518278192",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
