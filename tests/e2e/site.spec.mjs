@@ -243,7 +243,7 @@ test('Public pages do not expose email links or text', async ({page})=>{
   await page.goto(base+path,{waitUntil:'domcontentloaded'});
   expect(await page.locator('a[href^="mailto:"]').count(),'No direct email links on '+path).toBe(0);
   const shown=await page.locator('body').innerText();
-  expect(shown,'No visible personal email addresses on '+path).not.toMatch(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}/);
+  expect(shown,'No visible personal email addresses on '+path).not.toMatch(/[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/);
  }
 });
 
