@@ -557,3 +557,9 @@ body.vx-universe.vx-museum #archive .card{
   body.vx-universe.vx-overload .vx-workbench,
   body.vx-universe.vx-museum .vx-archive-foyer{padding:clamp(14px,4vw,22px)}
 }
+
+/* Preserve the existing large-monitor workstation and museum layouts. */
+@media(min-width:1900px){
+ body.vx-universe.vx-overload .shell,
+ body.vx-universe.vx-museum .wrap{max-width:min(96vw,3900px)}
+}
