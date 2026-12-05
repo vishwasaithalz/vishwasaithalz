@@ -73,3 +73,33 @@
  font-style:normal;color:var(--cyan);
 }
 .feature-ribbon a{display:inline-flex;align-items:center;min-height:38px}
+
+/* Arcade UI polish: generous spacing while keeping original game interfaces. */
+body.vx-universe{font-size:16px;line-height:1.65}
+body.vx-universe .shell{width:min(1100px,calc(100% - 48px))}
+body.vx-universe .hero{padding:clamp(38px,5vw,66px) clamp(18px,2.5vw,34px) 40px}
+body.vx-universe .hero h1{
+  font-size:clamp(58px,9.6vw,128px);
+  line-height:1.06;letter-spacing:-.06em;
+  margin-block:clamp(20px,2.5vw,32px) 20px;
+  overflow-wrap:anywhere;
+}
+body.vx-universe .hero .lead{font-size:clamp(16px,1.45vw,19px);line-height:1.7;max-width:65ch}
+body.vx-universe .eyebrow{font-size:12px;line-height:1.55;letter-spacing:.09em}
+body.vx-universe .feature-ribbon{gap:11px;margin-block:20px 30px}
+body.vx-universe .feature-ribbon a{min-height:44px;padding:10px 15px;font-size:12px;line-height:1.45}
+body.vx-universe .panel{padding:clamp(20px,2.6vw,32px)}
+body.vx-universe .hero-link{min-height:44px;line-height:1.5}
+body.vx-universe .tabs{gap:10px;flex-wrap:wrap}
+body.vx-universe .tab{min-height:44px;line-height:1.45}
+body.vx-universe .motion-section{padding:clamp(20px,3vw,38px);margin-top:clamp(26px,3vw,42px)}
+body.vx-universe .gif-gallery{gap:clamp(12px,1.8vw,22px)}
+body.vx-universe .gif-gallery a > span{min-height:48px;line-height:1.55}
+@media(max-width:640px){
+  body.vx-universe .shell{width:calc(100% - 28px)}
+  body.vx-universe .hero{padding:34px 9px 26px}
+  body.vx-universe .hero h1{font-size:clamp(50px,12.6vw,78px);line-height:1.06}
+  body.vx-universe .panel{padding:20px 15px}
+  body.vx-universe .feature-ribbon{gap:8px}
+  body.vx-universe .gif-gallery{gap:11px}
+}

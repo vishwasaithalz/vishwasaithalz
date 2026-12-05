@@ -31,6 +31,16 @@ jobs:
           import re
           import xml.etree.ElementTree as ET
           readme = Path('README.md').read_text(encoding='utf-8')
+          # Only public web/profile source files. No direct personal email on pages.
+          public_pages = [Path('README.md'), *Path('.').rglob('*.html'), *Path('.').rglob('*.svg')]
+          email_pattern = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+          for public_file in public_pages:
+              if 'node_modules' in public_file.parts:
+                  continue
+              page_text = public_file.read_text(encoding='utf-8')
+              assert not email_pattern.search(page_text), f'Public email address in {public_file}'
+              assert 'mailto:' not in page_text.lower(), f'Public mailto address in {public_file}'
+          print('Public HTML, SVG and README contact privacy checks passed')
           assert 'VISHWAS.EXE UNIFIED THEME START' in readme
           assert 'Vishwas Aithal' in readme
           assert not any(c in readme for c in (chr(0x2013), chr(0x2014), chr(0x2015))), 'Long dash punctuation found in profile README'

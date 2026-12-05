@@ -270,121 +270,114 @@ A Winamp-inspired chart generated from real public contribution data, not a fict
 The GitHub graph powers this animation. The clickable Snake game has keyboard controls and a mobile touch pad, with no uploaded scores.
 
 <a id="vx-chat"></a>
-## 💬 05 / THE CHAT WINDOW
+## 💬 05 / CHAT.EXE + TERMINAL.EXE
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/karma-live-chat.svg" width="74%" alt="Interactive archive chat preview. Click to ask about the blog, security projects and software experiments." /></a></p>
+**Two windows. One weird little corner of the internet.** Ask the timeline about the 2013 blog, or type a command in a pretend DOS prompt. Both actually respond in the browser.
 
-**💬 Real input, local replies.** The linked chat accepts questions about the 2013 blog, security labs, automation and projects. It is a scripted interactive timeline, not a human operator or live AI assistant.
-
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/amber-readme/nav-chat.svg" width="48%" alt="Enter the local interactive timeline chat" /></a></p>
-
-<a id="vx-terminal"></a>
-## ⌨️ 06 / DOS PROMPT TO MODERN TERMINAL
-
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/karma-terminal-launcher.svg" width="56%" alt="Compact simulated command interface. Open the interactive local terminal on GitHub Pages." /></a></p>
-
-Try `help`, `projects`, `story`, `status`, `open logsentry`, or `snake`. The browser terminal is interactive, but it does **not** execute real shell commands or access anyone's computer.
+<sub>Prefer the code to the games? <a href="#vx-engineering">OPEN THE ENGINEERING NOTES</a>.</sub>
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/amber-readme/nav-terminal.svg" width="48%" alt="Open the playable browser terminal" /></a>
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette"><img src="assets/amber-readme/nav-arcade.svg" width="48%" alt="Open the project roulette mini-game" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/karma-live-chat.svg" width="48%" alt="Open the scripted interactive archive chat" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/karma-terminal-launcher.svg" width="48%" alt="Open the interactive simulated DOS terminal" /></a>
 </p>
 
-## 🛠️ 07 / BEHIND THE SCREEN
+<p align="center">
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><strong>💬 ENTER CHAT.EXE</strong></a> &nbsp;·&nbsp;
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><strong>⌨️ LAUNCH COMMAND.COM</strong></a>
+</p>
 
-- **Privacy by default:** local-first projects and no public upload of private event logs.
-- **Authorized security research only:** work on systems with explicit permission.
-- **Reproducible experiments:** synthetic fixtures, tests, documented limitations.
-- **A real GitHub API utility:** public metadata via a read-only Python script.
+<sub>Try `help`, `projects`, `story` or `open logsentry`. These are scripted, local-only simulations, not live AI or access to a real computer.</sub>
+
+<a id="vx-terminal"></a>
+
+---
+
+<a id="vx-engineering"></a>
+## 🛠️ 06 / BEHIND THE SCREEN
+
+**Built to be explored. Built to be checked.** No fake badges or imaginary hacks.
+
+`Python` · `JavaScript` · `TypeScript` · `Node.js` · `Linux` · `GitHub Actions`
+
+| Operating rule | What it means |
+| :-- | :-- |
+| 🛡 **Permission first** | Authorized security research only |
+| 💾 **Private by design** | Local event logs stay local; public demos use synthetic fixtures |
+| 🧪 **Evidence over hype** | Source code, tests, limitations and read-only public metadata |
+
+<details>
+<summary><strong>🔍 OPEN THE ENGINEERING EVIDENCE / TOOLS & SOURCES</strong></summary>
+
+The GitHub metadata script fetches **public repository information only when you run it**. No API token or write access required.
 
 ```bash
-# Public repository information only. No API token or write access required.
 python tools/github_public_metrics.py
 ```
 
-<p align="center">
-<a href="https://github.com/vishwasaithalz/vishwasaithalz/blob/main/tools/github_public_metrics.py"><img src="assets/amber-readme/nav-metrics.svg" width="48%" alt="Read the public GitHub REST API metrics source" /></a>
-<a href="https://github.com/vishwasaithalz/LogSentry/pull/2"><img src="assets/amber-readme/nav-logsentry.svg" width="48%" alt="Read the merged LogSentry investigation limits improvement" /></a>
-</p>
+[Read the real metadata source](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/tools/github_public_metrics.py) · [LogSentry investigation limits](https://github.com/vishwasaithalz/LogSentry/pull/2) · [All repositories](https://github.com/vishwasaithalz?tab=repositories) · [Workshop](https://karma-ops-monitor.vercel.app)
 
-## ⚡ 08 / CURRENTLY INSTALLED
-
-<p align="center">
-<img src="https://img.shields.io/badge/Python-3E2A78?style=for-the-badge&amp;logo=python&amp;logoColor=FFD86B" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-23325C?style=for-the-badge&amp;logo=javascript&amp;logoColor=FFDF5A" alt="JavaScript" />
-<img src="https://img.shields.io/badge/TypeScript-173858?style=for-the-badge&amp;logo=typescript&amp;logoColor=65DEFF" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Node.js-235038?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=A9FF78" alt="Node.js" />
-<img src="https://img.shields.io/badge/Linux-3F2745?style=for-the-badge&amp;logo=linux&amp;logoColor=FFC55A" alt="Linux" />
-<img src="https://img.shields.io/badge/GitHub_Actions-3E244F?style=for-the-badge&amp;logo=githubactions&amp;logoColor=D8A3FF" alt="GitHub Actions" />
-</p>
-
-## 📡 09 / SYSTEM INFORMATION
-
-The public metadata script fetches the current repository information only when run. Read its code to confirm what it does. Counts do not imply official GitHub achievements or rankings.
-
-<p align="center">
-<a href="https://github.com/vishwasaithalz?tab=repositories"><img src="assets/amber-readme/nav-code.svg" width="48%" alt="Open all public GitHub repositories" /></a>
-<a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/nav-portfolio.svg" width="48%" alt="Open the live Vishwas Aithal portfolio workshop" /></a>
-</p>
-
-<details>
-<summary>🧰 More experiments and design references</summary>
-
-- [Flagship API](https://github.com/vishwasaithalz/flagship-api): API engineering experiments.
-- [Next.js Boilerplate](https://github.com/vishwasaithalz/nextjs-boilerplate): starter and sandbox.
-- [Profile design catalog](https://github.com/abhisheknaiidu/awesome-github-profile-readme): open-source inspiration.
-- [Real animation workflows](https://github.com/vishwasaithalz/vishwasaithalz/actions): see GitHub Actions runs.
+**More experiments:** [Flagship API](https://github.com/vishwasaithalz/flagship-api) · [Next.js Boilerplate](https://github.com/vishwasaithalz/nextjs-boilerplate) · [GitHub Actions](https://github.com/vishwasaithalz/vishwasaithalz/actions)
 
 </details>
 
 <a id="vx-arcade"></a>
-## 🕹️ ARCADE 3.0 / A playable workshop
 
-The Vishwas Aithal Arcade includes an original physics pinball table, Snake, a local scripted story chat, a read-only simulated terminal and a project roulette. No gameplay data is sent to an external service.
+---
+
+## 🕹️ 07 / ARCADE 3.0 · THE BONUS DISC
+
+**Work first. Play after. Or don't.** Pinball, Snake, roulette, the chat and terminal all live inside the actual [Arcade](https://vishwasaithalz.github.io/vishwasaithalz/arcade/). No dead-button museum pieces.
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball"><img src="assets/amber-readme/nav-pinball.svg" width="47%" alt="Play the physics-based Vishwas Aithal Pinball game" /></a>
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette"><img src="assets/amber-readme/nav-arcade.svg" width="47%" alt="Explore the random real-project arcade" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball"><img src="assets/amber-readme/nav-pinball.svg" width="48%" alt="Play original physics-based pinball" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette"><img src="assets/amber-readme/nav-arcade.svg" width="48%" alt="Explore a randomly selected real GitHub project" /></a>
+</p>
+
+**QUICK LAUNCH:** [🎱 Pinball](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball) · [🐍 Snake](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake) · [🎲 Project Roulette](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette) · [💬 Chat](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat) · [⌨️ Terminal](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal)
+
+<details>
+<summary><strong>🎞 OPEN SIX ORIGINAL PROJECT ANIMATIONS</strong></summary>
+
+<p align="center">
+<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/arcade-gifs/logsentry.gif" width="31%" alt="LogSentry themed animation" /></a>
+<a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="31%" alt="Recon Lite themed animation" /></a>
+<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="31%" alt="Automation Lab themed animation" /></a>
+<a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="31%" alt="CyberPlayground themed animation" /></a>
+<a href="https://yyyh-phi.vercel.app"><img src="assets/arcade-gifs/yyyh.gif" width="31%" alt="YinYangYoHackers themed animation" /></a>
+<a href="https://karma-ops-monitor.vercel.app"><img src="assets/arcade-gifs/karma-ops.gif" width="31%" alt="Portfolio workshop themed animation" /></a>
+</p>
+
+Original themed graphics, not live security findings or measured production performance.
+
+</details>
+
+## 🎞️ 08 / THE SCREENSAVER VAULT
+
+<p align="center">
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="56%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
 </p>
 
 <details>
-<summary><strong>🎞 Open six project-specific original animated GIFs</strong></summary>
-
-<p align="center">
-<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/arcade-gifs/logsentry.gif" width="31%" alt="LogSentry event scanner animation" /></a>
-<a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="31%" alt="Recon Lite header sweep animation" /></a>
-<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="31%" alt="Automation Lab workflow pulse animation" /></a>
-<a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="31%" alt="CyberPlayground retro pixel runner animation" /></a>
-<a href="https://yyyh-phi.vercel.app"><img src="assets/arcade-gifs/yyyh.gif" width="31%" alt="YYYH retro spinner animation" /></a>
-<a href="https://karma-ops-monitor.vercel.app"><img src="assets/arcade-gifs/karma-ops.gif" width="31%" alt="Vishwas Aithal Ops radar sweep animation" /></a>
-</p>
-
-Each clip depicts the project's theme. Graphics do not represent live security findings, simulated user data or measured production performance.
-
-</details>
-
-## 🎞️ 10 / SCREENSAVER VAULT
-
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="72%" alt="Original Vishwas Aithal animated project signal. Click to open the interactive arcade." /></a>
-
-<details><summary>Open the original orbital artwork</summary>
-<img src="assets/karma-orbit.svg" width="75%" alt="Original Vishwas Aithal orbit art" />
+<summary><strong>🪐 UNLOCK THE ORBITAL ARTWORK</strong></summary>
+<p align="center"><img src="assets/karma-orbit.svg" width="75%" alt="Original project-orbit illustration" /></p>
 </details>
 
 <a id="vx-contact"></a>
-<p align="center"><img src="assets/amber-readme/brand-strip-contact.svg" width="100%" alt="Open communications section" /></p>
 
-## 💌 11 / SEND A MESSAGE
+---
 
-**Verified owner supplied social destinations:** [X: @vishwasaithalz](https://x.com/vishwasaithalz) · [LinkedIn](https://www.linkedin.com/in/vishwas-aithal/) · [Quora](https://www.quora.com/profile/Vishwasaithal) · [YouTube](https://www.youtube.com/@vishwasaithalz)
-
-
-<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="100%" alt="Animated Vishwas Aithal communications console. Click to connect on LinkedIn." /></a>
+## 💌 09 / OPEN COMMUNICATIONS
 
 <p align="center">
-<a href="https://www.linkedin.com/in/vishwas-aithal"><img src="assets/amber-readme/nav-linkedin.svg" width="31%" alt="Open LinkedIn" /></a>
-<a href="https://www.youtube.com/@vishwasaithalz"><img src="assets/amber-readme/nav-youtube.svg" width="31%" alt="Open YouTube" /></a>
-<a href="https://github.com/vishwasaithalz"><img src="assets/amber-readme/nav-code.svg" width="31%" alt="Open GitHub" /></a>
+<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="76%" alt="Animated original communications console; open LinkedIn" /></a>
 </p>
 
-<sub>Public project demonstrations only. No private repository names are exposed. Animated SVGs include reduced-motion styling where supported. The arcade runs locally in the browser with no analytics or API calls. © Vishwas Aithal.</sub>
+<p align="center">
+<a href="https://www.linkedin.com/in/vishwas-aithal/"><strong>💼 LINKEDIN</strong></a> &nbsp;·&nbsp;
+<a href="https://github.com/vishwasaithalz"><strong>⌘ GITHUB</strong></a> &nbsp;·&nbsp;
+<a href="https://x.com/vishwasaithalz"><strong>✕ X</strong></a> &nbsp;·&nbsp;
+<a href="https://www.youtube.com/@vishwasaithalz"><strong>▶ YOUTUBE</strong></a> &nbsp;·&nbsp;
+<a href="https://www.quora.com/profile/Vishwasaithal"><strong>✍ QUORA</strong></a>
+</p>
+
+<sub>Original interactive demos and artwork. No private repository data is displayed, and the browser arcade does not run real shell commands. © Vishwas Aithal.</sub>
