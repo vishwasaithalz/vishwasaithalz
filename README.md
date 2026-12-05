@@ -23,17 +23,19 @@
 </p>
 <!-- VISHWAS.EXE UNIFIED THEME END -->
 
-## START HERE / THREE BUILDS
+## START HERE / THREE ENGINEERING BUILDS
 
-I build browser-based security training, practical automation, and entertainment discovery products. The retro computer above is the story behind the work; these are the projects to open first.
+I work on defensive security tooling, API design, and reproducible automation. Here are three repositories where you can inspect the code and tests, not just screenshots.
 
-| Build | What you can inspect | Open |
+| Project | Engineering evidence | Source |
 | :-- | :-- | :-- |
-| **NetMirror** | Movie, TV, and anime discovery product | [Live site](https://netmirror.fit/) · [Source is private](https://github.com/vishwasaithalz/Netmirror) |
-| **CyberLab** | Interactive defensive simulator with ten topics, a Final Quiz, and fictional threat exercises | [Live CyberLab](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/) · [Public source](https://github.com/vishwasaithalz/CyberPlayground/tree/main/simulator) · [CyberPlayground tools](https://cyber-playground-nu.vercel.app/) |
-| **AI Automation Lab** | Reproducible workflows and the Quora Answer Studio source | [Repository](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Quora assistant](https://github.com/vishwasaithalz/AI-Automation-Lab/tree/main/quora-assistant) |
+| **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source and tests](https://github.com/vishwasaithalz/LogSentry) |
+| **Flagship API** | Node.js HTTP service, request validation, consistent errors, integration tests | [Source and tests](https://github.com/vishwasaithalz/flagship-api) |
+| **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source and tests](https://github.com/vishwasaithalz/AI-Automation-Lab) |
 
-**Also explore:** [LogSentry](https://github.com/vishwasaithalz/LogSentry) for offline Windows event triage · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) for offline HTTP header review · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) for the original blog.
+**Demonstration status:** Repo artwork and themed GIFs are not footage of a working application. Short, real CLI/API demonstration recordings are planned. The source, examples and test instructions are available now.
+
+**Other work:** [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
 
 <p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/vishwas-boot.gif" width="100%" alt="Original animated CRT boot sequence, from early Windows through Blogger to Vishwas Aithal’s engineering workspace. Open the interactive BOOTDISK computer." /></a></p>
 <p align="center"><sub><strong>▶ BOOT REPLAY</strong> · The animation plays in the profile; interactive era controls, original games and the terminal open on GitHub Pages.</sub></p>
@@ -70,7 +72,7 @@ I build browser-based security training, practical automation, and entertainment
 <summary><strong>📁 START MENU / JUMP TO A SECTION</strong></summary>
 <p align="center">
 <a href="#vx-memory">💾 ORIGIN STORY</a> ·
-<a href="#vx-projects">🗂️ SIX PROJECTS</a> ·
+<a href="#vx-projects">🗂️ PROJECT ARCHIVE</a> ·
 <a href="#vx-overload">💥 OVERLOAD</a> ·
 <a href="#vx-museum">📼 INTERNET MUSEUM</a> ·
 <a href="#vx-contributions">🎚️ CONTRIBUTIONS</a> ·
@@ -120,9 +122,9 @@ Still curious. Still building. Still pressing every button.
 <a id="vx-projects"></a>
 <p align="center"><img src="assets/amber-readme/brand-strip-projects.svg" width="100%" alt="Program Files project launcher section" /></p>
 
-## 🗂️ 01 / PROGRAM FILES / MY PROJECTS
+## 🗂️ 01 / PROGRAM FILES / PROJECT ARCHIVE
 
-**Six real shortcuts, six distinct personalities.** These icons open public source code or working demos, not decorative dead ends.
+The three engineering showcase repos appear above. Open this archive to explore additional projects and original interactive experiments.
 
 <details>\n<summary><strong>Open the full six-project icon gallery</strong></summary>\n\n<p align="center">
 <a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="48%" alt="LogSentry, open defensive Windows event project" /></a>
