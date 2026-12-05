@@ -29,11 +29,11 @@ I work on defensive security tooling, API design, and reproducible automation. H
 
 | Project | Engineering evidence | Source |
 | :-- | :-- | :-- |
-| **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source and tests](https://github.com/vishwasaithalz/LogSentry) |
-| **Flagship API** | Node.js HTTP service, request validation, consistent errors, integration tests | [Source and tests](https://github.com/vishwasaithalz/flagship-api) |
-| **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source and tests](https://github.com/vishwasaithalz/AI-Automation-Lab) |
+| **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source](https://github.com/vishwasaithalz/LogSentry) · [Real CLI demo](https://github.com/vishwasaithalz/LogSentry#real-logsentry-cli-demonstration) |
+| **Flagship API** | Node.js HTTP service, request validation, consistent errors, integration tests | [Source](https://github.com/vishwasaithalz/flagship-api) · [Real HTTP demo](https://github.com/vishwasaithalz/flagship-api#working-api-demo) |
+| **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Real workflow demo](https://github.com/vishwasaithalz/AI-Automation-Lab#real-automation-cli-demonstration) |
 
-**Demonstration status:** Repo artwork and themed GIFs are not footage of a working application. Short, real CLI/API demonstration recordings are planned. The source, examples and test instructions are available now.
+**Evidence:** Each showcase README now contains a GIF generated from actual local program output with passing GitHub Actions tests. The automation demo explicitly uses a mock provider, not live model inference.
 
 **Other work:** [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
 
