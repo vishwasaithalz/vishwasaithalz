@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Authenticated GitHub Actions snapshot",
-  "checkedAt": "2026-12-05T12:24:57.018Z",
+  "checkedAt": "2026-12-06T12:21:14.883Z",
   "timeMeaning": "Snapshot content changed at this time; unchanged checks do not create commits.",
   "results": [
     {
@@ -28,20 +28,38 @@
     {
       "name": "AI-Automation-Lab",
       "status": "success",
-      "sha": "f1719900a893c27be3e4eac91ba4357aa0452430",
-      "message": "docs: record verified reel render and separate pending AI GPU milestones",
-      "commitDate": "2026-12-05T06:58:26Z",
+      "sha": "8de37a92619c4b2f7e9ffad80f09e7131f1e39f0",
+      "message": "Add free-first direct Meta Reel publisher\n\nAdd dry-run-first Instagram Reel publishing through Meta Graph API v27.0, offline secret-gate tests, and a guarded manual GitHub Actions workflow.",
+      "commitDate": "2026-12-06T10:49:12Z",
       "files": [
         {
-          "name": "docs/AI_VIDEO_LAB_MASTER_PLAN.md",
-          "status": "modified",
-          "additions": 11,
-          "deletions": 5
+          "name": ".github/workflows/meta-reel-publish.yml",
+          "status": "added",
+          "additions": 67,
+          "deletions": 0
+        },
+        {
+          "name": "social/meta/README.md",
+          "status": "added",
+          "additions": 40,
+          "deletions": 0
+        },
+        {
+          "name": "social/meta/meta_reel_publish.py",
+          "status": "added",
+          "additions": 192,
+          "deletions": 0
+        },
+        {
+          "name": "tests/test_meta_reel_publish.py",
+          "status": "added",
+          "additions": 69,
+          "deletions": 0
         }
       ],
-      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/f1719900a893c27be3e4eac91ba4357aa0452430",
+      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/8de37a92619c4b2f7e9ffad80f09e7131f1e39f0",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47491646016",
+      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47640475309",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
@@ -94,8 +112,8 @@
         }
       ],
       "url": "https://github.com/vishwasaithalz/YYYH/commit/c75f4c08893dfd535c89e75c316fb734ee76576d",
-      "ci": "failure",
-      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47518278192",
+      "ci": "success",
+      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47647521881",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
