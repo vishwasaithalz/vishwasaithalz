@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "Authenticated GitHub Actions snapshot",
-  "checkedAt": "2026-12-06T12:21:14.883Z",
+  "checkedAt": "2026-12-07T13:58:28.881Z",
   "timeMeaning": "Snapshot content changed at this time; unchanged checks do not create commits.",
   "results": [
     {
@@ -28,39 +28,24 @@
     {
       "name": "AI-Automation-Lab",
       "status": "success",
-      "sha": "8de37a92619c4b2f7e9ffad80f09e7131f1e39f0",
-      "message": "Add free-first direct Meta Reel publisher\n\nAdd dry-run-first Instagram Reel publishing through Meta Graph API v27.0, offline secret-gate tests, and a guarded manual GitHub Actions workflow.",
-      "commitDate": "2026-12-06T10:49:12Z",
+      "sha": "0eca5a9e8fb5760b41f4b8d2e4f572607734e370",
+      "message": "Trigger one-time NOSTALGIA original-video release and Cloudflare public media readiness test",
+      "commitDate": "2026-12-07T13:13:53Z",
       "files": [
         {
-          "name": ".github/workflows/meta-reel-publish.yml",
+          "name": "ops/buffer-media-preflight-20261207.request",
           "status": "added",
-          "additions": 67,
-          "deletions": 0
-        },
-        {
-          "name": "social/meta/README.md",
-          "status": "added",
-          "additions": 40,
-          "deletions": 0
-        },
-        {
-          "name": "social/meta/meta_reel_publish.py",
-          "status": "added",
-          "additions": 192,
-          "deletions": 0
-        },
-        {
-          "name": "tests/test_meta_reel_publish.py",
-          "status": "added",
-          "additions": 69,
+          "additions": 1,
           "deletions": 0
         }
       ],
-      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/8de37a92619c4b2f7e9ffad80f09e7131f1e39f0",
+      "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/commit/0eca5a9e8fb5760b41f4b8d2e4f572607734e370",
       "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47640475309",
-      "release": null,
+      "ciUrl": "https://github.com/vishwasaithalz/AI-Automation-Lab/actions/runs/47828291452",
+      "release": {
+        "name": "NOSTALGIA.EXE approved photo Reels 2026",
+        "url": "https://github.com/vishwasaithalz/AI-Automation-Lab/releases/tag/nostalgia-reels-2026"
+      },
       "releaseStatus": "checked",
       "providerWarnings": []
     },
@@ -112,8 +97,8 @@
         }
       ],
       "url": "https://github.com/vishwasaithalz/YYYH/commit/c75f4c08893dfd535c89e75c316fb734ee76576d",
-      "ci": "success",
-      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47647521881",
+      "ci": "failure",
+      "ciUrl": "https://github.com/vishwasaithalz/YYYH/actions/runs/47833888818",
       "release": null,
       "releaseStatus": "checked",
       "providerWarnings": []
