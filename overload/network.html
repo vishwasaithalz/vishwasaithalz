@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>VISHWAS.EXE | Network Neighborhood</title>
-<meta name="theme-color" content="#0b1b30"><meta name="description" content="An original, animated and keyboard-accessible navigation map of Vishwas Aithal's public GitHub engineering projects. No scanning or network measurements.">
+<meta name="theme-color" content="#0b1b30"><meta name="description" content="An original, animated and keyboard-accessible navigation map of Vishwas Aithal's public engineering projects and demos. No scanning or network measurements.">
 <style>
 :root{font-family:Consolas,"Courier New",monospace;background:#051927;color:#d8f9ec}
 *{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(circle at 50% 42%,#15445d 0,#081d30 48%,#071322 90%)}
@@ -31,7 +31,7 @@ a:hover,button:hover{background:#24667b}a:focus-visible,button:focus-visible,[ta
 <main class="wrapper">
 <div class="kicker">EXTRA PACK 04 / A VISUAL PROJECT LAUNCHER</div>
 <h1>NETWORK<br><span>NEIGHBORHOOD.EXE</span></h1>
-<p class="intro">A retro network explorer for the real public GitHub projects inside the Vishwas Aithal universe. Click a node to inspect its project, then use the explicit link to open the source. The animated lines are visual navigation paths, not network traffic or measured infrastructure.</p>
+<p class="intro">A retro network explorer for the real public projects and demos inside the Vishwas Aithal universe. Click a node to inspect its project, then use the explicit link to open its repository or demo. The animated lines are visual navigation paths, not network traffic or measured infrastructure.</p>
 <nav class="links"><a href="./">💥 OVERLOAD 2.0</a><a href="game-room.html">🎮 BONUS GAMES</a><a href="../memory/">🖥️ MEMORY OS</a><a href="https://github.com/vishwasaithalz">⌨️ GITHUB</a></nav>
 <section class="layout">
 <div class="window"><div class="titlebar"><span>📡 C:\\NETWORK NEIGHBORHOOD</span><span>MAP ONLY / NOT A SCAN</span></div>
@@ -43,21 +43,21 @@ a:hover,button:hover{background:#24667b}a:focus-visible,button:focus-visible,[ta
 <text x="600" y="261" text-anchor="middle" fill="#e8ffe9" font-size="26" font-weight="bold">VISHWAS.EXE</text><text x="600" y="288" text-anchor="middle" fill="#a9f5d0" font-size="19">PUBLIC</text><text x="600" y="315" text-anchor="middle" fill="#a9f5d0" font-size="16">WORKBENCH</text><text x="600" y="342" text-anchor="middle" fill="#a9f5d0" font-size="13">vishwasaithalz</text>
 <g id="nodes"></g>
 </svg></div>
-<div class="board"><span class="chip">8 PUBLIC PROJECT SHORTCUTS</span><span class="chip">SOURCE LINKS ONLY</span><span class="chip">NO NETWORK REQUESTS</span></div>
+<div class="board"><span class="chip">8 PUBLIC PROJECT SHORTCUTS</span><span class="chip">PUBLIC DESTINATIONS</span><span class="chip">NO NETWORK REQUESTS</span></div>
 </div></div>
 <div class="window"><div class="titlebar"><span>📁 DETAILS / SELECT A NODE</span><span>LOCAL</span></div><div class="inner">
-<div id="details" aria-live="polite"><h2>Choose a public project</h2><p>Select one of the nodes or project buttons to inspect its purpose and open the exact public repository.</p></div>
+<div id="details" aria-live="polite"><h2>Choose a public project</h2><p>Select one of the nodes or project buttons to inspect its purpose and open the public repository or demo.</p></div>
 <h3 style="font-size:16px;color:#f4d9ae;margin:24px 0 8px">Available projects</h3>
 <div id="project-list"></div>
 </div></div>
 </section>
-<div class="notice"><strong>Privacy and accuracy:</strong> this is an illustrated project directory, not a port scan, topology discovery tool, threat dashboard or live uptime monitor. Node positions and animated cables are purely artistic. Every destination is a public GitHub repository known from the linked account. No private repository data, auth tokens, analytics, external media or network calls are loaded by this map.</div>
+<div class="notice"><strong>Privacy and accuracy:</strong> this is an illustrated project directory, not a port scan, topology discovery tool, threat dashboard or live uptime monitor. Node positions and animated cables are purely artistic. Every destination is a public repository or a project demo. No private repository data, auth tokens, analytics, external media or network calls are loaded by this map.</div>
 <footer class="small">© Vishwas Aithal. Original SVG navigation artwork. Select a project with mouse, touch, Tab/Enter or the project list.</footer>
 </main>
 <script>
 (function(){
 'use strict';
-const DATA=[{"id":"log","name":"LogSentry","type":"Defensive Windows event learning","link":"https://github.com/vishwasaithalz/LogSentry","x":275,"y":106,"icon":"🛡️"},{"id":"cyber","name":"CyberPlayground","type":"Educational cybersecurity labs","link":"https://github.com/vishwasaithalz/CyberPlayground","x":660,"y":104,"icon":"🎓"},{"id":"ai","name":"AI Automation Lab","type":"Reproducible workflow experiments","link":"https://github.com/vishwasaithalz/AI-Automation-Lab","x":995,"y":145,"icon":"🤖"},{"id":"recon","name":"Recon Lite","type":"Public HTTP signal experiments","link":"https://github.com/vishwasaithalz/recon-lite","x":1052,"y":348,"icon":"📡"},{"id":"yyyh","name":"YinYangYoHackers","type":"The 2013 blogger legacy, reimagined","link":"https://github.com/vishwasaithalz/YYYH","x":795,"y":470,"icon":"🌐"},{"id":"ops","name":"Ops Monitor","type":"Portfolio operations workbench","link":"https://github.com/vishwasaithalz/KARMA-Ops-Monitor","x":413,"y":468,"icon":"🧪"},{"id":"flagship","name":"Flagship API","type":"API engineering experiments","link":"https://github.com/vishwasaithalz/flagship-api","x":132,"y":343,"icon":"🔧"},{"id":"nextjs","name":"Next.js Boilerplate","type":"Starter and web engineering sandbox","link":"https://github.com/vishwasaithalz/nextjs-boilerplate","x":98,"y":182,"icon":"🧱"}],$=id=>document.getElementById(id),svgNS='http://www.w3.org/2000/svg';let selected=null;
+const DATA=[{"id":"log","name":"LogSentry","type":"Defensive Windows event learning","link":"https://github.com/vishwasaithalz/LogSentry","x":275,"y":106,"icon":"🛡️"},{"id":"cyber","name":"CyberPlayground","type":"Educational cybersecurity labs","link":"https://github.com/vishwasaithalz/CyberPlayground","x":660,"y":104,"icon":"🎓"},{"id":"ai","name":"AI Automation Lab","type":"Reproducible workflow experiments","link":"https://github.com/vishwasaithalz/AI-Automation-Lab","x":995,"y":145,"icon":"🤖"},{"id":"recon","name":"Recon Lite","type":"Public HTTP signal experiments","link":"https://recon-lite.vercel.app/","x":1052,"y":348,"icon":"📡"},{"id":"yyyh","name":"YinYangYoHackers","type":"The 2013 blogger legacy, reimagined","link":"https://github.com/vishwasaithalz/YinYangYo-Legacy-Blog","x":795,"y":470,"icon":"🌐"},{"id":"ops","name":"Ops Monitor","type":"Portfolio operations workbench","link":"https://karma-ops-monitor.vercel.app/","x":413,"y":468,"icon":"🧪"},{"id":"flagship","name":"Flagship API","type":"API engineering experiments","link":"https://flagship-api.vercel.app/","x":132,"y":343,"icon":"🔧"},{"id":"nextjs","name":"Next.js Boilerplate","type":"Starter and web engineering sandbox","link":"https://nextjs-boilerplate-yyyh1.vercel.app/","x":98,"y":182,"icon":"🧱"}],$=id=>document.getElementById(id),svgNS='http://www.w3.org/2000/svg';let selected=null;
 const nodeRoot=$('nodes'),wires=$('wires'),list=$('project-list');
 const safeEl=(tag,attrs,body)=>{let el=document.createElementNS(svgNS,tag);for(const [k,v] of Object.entries(attrs))el.setAttribute(k,String(v));if(body!==undefined)el.textContent=String(body);return el};
 DATA.forEach((d,i)=>{
@@ -71,8 +71,8 @@ g.addEventListener('click',()=>select(d.id));g.addEventListener('keydown',e=>{if
 let b=document.createElement('button');b.type='button';b.dataset.id=d.id;b.textContent=d.icon+' '+d.name;b.addEventListener('click',()=>select(d.id));list.appendChild(b)
 });
 function select(id){let d=DATA.find(x=>x.id===id);if(!d)return;selected=id;document.querySelectorAll('[data-id]').forEach(el=>{el.classList.toggle('selected',el.dataset.id===id);el.setAttribute('aria-pressed',String(el.dataset.id===id))});
-const root=$('details');root.replaceChildren();let h=document.createElement('h2');h.textContent=d.icon+' '+d.name;let p=document.createElement('p');p.textContent=d.type;let note=document.createElement('p');note.className='type';note.textContent='Public GitHub repository. Open source to inspect actual code and documented limits.';
-let a=document.createElement('a');a.href=d.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent='↗ OPEN PUBLIC SOURCE';root.append(h,p,note,a)}
+const root=$('details');root.replaceChildren();let h=document.createElement('h2');h.textContent=d.icon+' '+d.name;let p=document.createElement('p');p.textContent=d.type;let note=document.createElement('p');note.className='type';note.textContent='Public repository or project demo. Open the destination to explore the project.';
+let a=document.createElement('a');a.href=d.link;a.target='_blank';a.rel='noopener noreferrer';a.textContent='↗ OPEN PROJECT';root.append(h,p,note,a)}
 select(DATA[0].id);
 })();
 </script><script src="../assets/brand/new-tabs.js" defer></script></body></html>

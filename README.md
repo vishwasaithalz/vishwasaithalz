@@ -171,7 +171,7 @@ Public homepages were inspected in a browser on 2026-11-06. A working landing pa
 
 The after-school PC, now with more buttons than anyone reasonably needs. **This expansion contains playable original Minesweeper and Pong, a working pixel painting canvas with PNG export, a playful PC parts selector, a safe terminal, a visual-only defrag toy, a retro BIOS boot screen, an XP-style fake welcome screen, an original screensaver and user-triggered synthesized boot tones.**
 
-**A separate illustrated Network Neighborhood** maps eight public GitHub repositories as clickable nodes. The main dashboard can optionally request recent *public* GitHub events without a token. Real source links remain front and center, private repository contents never enter the display, and the apps use no third-party scripts or tracking.
+**A separate illustrated Network Neighborhood** maps eight public project and demo shortcuts as clickable nodes. The main dashboard can optionally request recent *public* GitHub events without a token. Real source links remain front and center, private repository contents never enter the display, and the apps use no third-party scripts or tracking.
 
 <p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><strong>💥 BOOT OVERLOAD 2.0</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/game-room.html"><strong>🚀 BONUS GAMES</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/network.html"><strong>🌐 NETWORK MAP</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/capsule.html"><strong>💾 FLOPPY CAPSULE</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/tracker.html"><strong>🎚️ TRACKER STUDIO</strong></a></p>
 
@@ -191,7 +191,7 @@ The after-school PC, now with more buttons than anyone reasonably needs. **This 
 | `CONTROL.EXE` | Four color schemes, keyboard shortcuts and a secret nostalgia Easter egg |
 | `STARFIGHTER.EXE` | Original geometric space shooter with waves, score and keyboard or touch controls |
 | `PIXEL RACER.EXE` | Original three-lane avoidance racer with local best distance and increasing speed |
-| `NEIGHBORHOOD.EXE` | Accessible SVG map linking eight public repositories, not a real infrastructure topology |
+| `NEIGHBORHOOD.EXE` | Accessible SVG map linking eight public projects and demos, not a real infrastructure topology |
 | `FLOPPY.EXE` | Four browser-only virtual disks for personal notes, downloadable as a TXT backup |
 | `BSOD-PARODY.EXE` | Harmless blue-screen joke with an explicit exit and no actual system access |
 | `TRACKER.EXE` | Original user-created 16-step Web Audio rhythm patterns with four synthesized voices, tempo control, local saving and JSON export |

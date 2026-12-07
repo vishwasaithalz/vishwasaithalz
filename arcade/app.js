@@ -122,7 +122,7 @@ termLine("Type 'help' for available commands. No shell commands are executed.", 
 termLine(" ");
 const projects = [
   {key:"logsentry",icon:"🛡️",name:"LogSentry",desc:"Defensive analysis of imported Windows security events",url:"https://github.com/vishwasaithalz/LogSentry",type:"SECURITY"},
-  {key:"recon-lite",icon:"🔎",name:"Recon Lite",desc:"HTTP response and security-header investigation",url:"https://github.com/vishwasaithalz/recon-lite",type:"SECURITY"},
+  {key:"recon-lite",icon:"🔎",name:"Recon Lite",desc:"HTTP response and security-header investigation",url:"https://recon-lite.vercel.app/",type:"SECURITY"},
   {key:"automation",icon:"🤖",name:"AI Automation Lab",desc:"Provider-neutral workflows with local mock mode",url:"https://github.com/vishwasaithalz/AI-Automation-Lab",type:"AUTOMATION"},
   {key:"cyberplayground",icon:"🎮",name:"CyberPlayground",desc:"Safe browser-based security learning labs",url:"https://cyber-playground-nu.vercel.app",type:"LEARNING"},
   {key:"yyyh",icon:"🌗",name:"YinYangYoHackers",desc:"Cybersecurity publishing with roots in 2013",url:"https://yyyh-phi.vercel.app",type:"PUBLISHING"},
