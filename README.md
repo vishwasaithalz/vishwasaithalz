@@ -37,7 +37,7 @@ I work on defensive security tooling, API design, and reproducible automation. H
 
 **Other work:** [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
 
-**Production engineering case study:** [Cloudflare Workers, DNSSEC, 106-page sitemap verification and Google indexing limitations](https://github.com/vishwasaithalz/Netmirror/blob/main/docs/engineering-case-study-cloudflare-indexing-2026-12.md). Includes independently checked GitHub Actions receipts, real production routing and clearly stated limitations.
+**Production engineering case study:** [Cloudflare Workers, DNSSEC, 106-page sitemap verification and Google indexing limitations](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/case-studies/netmirror-cloudflare-2026.md). Includes a real production-verification summary and clearly stated limits. Detailed CI receipts are retained in the private engineering repository.
 
 <p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/vishwas-boot.gif" width="100%" alt="Original animated CRT boot sequence, from early Windows through Blogger to Vishwas Aithal’s engineering workspace. Open the interactive BOOTDISK computer." /></a></p>
 <p align="center"><sub><strong>▶ BOOT REPLAY</strong> · The animation plays in the profile; interactive era controls, original games and the terminal open on GitHub Pages.</sub></p>
