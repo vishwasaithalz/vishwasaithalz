@@ -6,7 +6,7 @@
 
 ### BOOTDISK · VISHWAS.EXE · SYSTEM ONLINE
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="90%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK experience." /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="100%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK experience." /></a></p>
 
 ### [▶ PRESS START · BOOT THE COMPUTER](https://vishwasaithalz.github.io/vishwasaithalz/)
 
@@ -33,11 +33,11 @@ My flagship projects bring together interactive cybersecurity education, defensi
 | :-- | :-- | :-- |
 | **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source](https://github.com/vishwasaithalz/LogSentry) · [Real CLI demo](https://github.com/vishwasaithalz/LogSentry#real-logsentry-cli-demonstration) |
 | **CyberPlayground** | Interactive browser-based cybersecurity education and hands-on learning | [Source](https://github.com/vishwasaithalz/CyberPlayground) · [Explore the playground](https://cyber-playground-nu.vercel.app/) |
-| **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Real workflow demo](https://github.com/vishwasaithalz/AI-Automation-Lab#real-automation-cli-demonstration) |
+| **AI Automation Lab** | Local-first AI workflows, real read-only SEO and CI audits, content generation and media tooling | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Automation workbench](https://github.com/vishwasaithalz/AI-Automation-Lab#automation-workbench--start-here) |
 
-**Evidence:** LogSentry and AI Automation Lab feature recorded local CLI demonstrations. CyberPlayground offers browser-based educational labs. The automation CLI uses a mock provider, not live model inference.
+**Evidence:** LogSentry and AI Automation Lab feature recorded local CLI demonstrations. CyberPlayground offers browser-based educational labs. The recorded automation CLI demo uses a mock provider. An optional loopback-only local AI adapter is available; a running model server is required. Real read-only SEO and CI checks are also implemented.
 
-**Other work:** [Flagship API](https://github.com/vishwasaithalz/flagship-api) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
+**Other work:** [Flagship API demo](https://flagship-api.vercel.app/) · [Recon Lite demo](https://recon-lite.vercel.app/) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). Secondary demos and the original blog remain accessible without competing for the three primary showcase slots.
 
 **Production engineering case study:** [Cloudflare Workers, DNSSEC, 106-page sitemap verification and Google indexing limitations](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/case-studies/netmirror-cloudflare-2026.md). Includes a real production-verification summary and clearly stated limits. Detailed CI receipts are retained in the private engineering repository.
 
@@ -150,13 +150,13 @@ The three engineering showcase repos appear above. Open this archive to explore 
 | Project | Scope | Evidence |
 | :-- | :-- | :-- |
 | [LogSentry](https://github.com/vishwasaithalz/LogSentry) | Imported Windows security event analysis | Python CLI, synthetic fixtures, explicit investigation limits |
-| [Recon Lite](https://github.com/vishwasaithalz/recon-lite) | HTTP security-header and response analysis | [Public Signal Room demo](https://recon-lite.vercel.app) |
-| [AI Automation Lab](https://github.com/vishwasaithalz/AI-Automation-Lab) | Provider-neutral workflow experiments | Deterministic local mock examples |
+| [Recon Lite](https://recon-lite.vercel.app/) | HTTP security-header and response analysis | [Public Signal Room demo](https://recon-lite.vercel.app) |
+| [AI Automation Lab](https://github.com/vishwasaithalz/AI-Automation-Lab) | Local-first AI, SEO, CI and content automation | Mock CLI demo, optional local model provider, read-only adapters |
 | [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) | Browser-based security education | [Public learning labs](https://cyber-playground-nu.vercel.app) |
-| [YinYangYoHackers](https://github.com/vishwasaithalz/YYYH) | Cybersecurity learning and technology publishing | [Public website](https://yinyangyohackers.blogspot.com/) |
-| [Vishwas Aithal Ops Monitor](https://github.com/vishwasaithalz/KARMA-Ops-Monitor) | Portfolio and engineering operations | [Vishwas Aithal workshop](https://karma-ops-monitor.vercel.app) |
+| [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) | Cybersecurity learning and technology publishing | [Public website](https://yinyangyohackers.blogspot.com/) |
+| [Vishwas Aithal Ops Monitor](https://karma-ops-monitor.vercel.app/) | Portfolio and engineering operations | [Vishwas Aithal workshop](https://karma-ops-monitor.vercel.app) |
 
-Public homepages were inspected in a browser on 2026-11-06. A working landing page does not certify every feature. LogSentry and AI Automation Lab have local CLI or mock examples, not a claimed hosted equivalent.
+Public homepages were inspected in a browser on 2026-11-06. A working landing page does not certify every feature. LogSentry has a local CLI. AI Automation Lab includes local workflow tooling and opt-in read-only public checks; its recorded AI demonstration remains mock-based, not a claimed hosted model.
 </details>
 
 
@@ -325,7 +325,7 @@ python tools/github_public_metrics.py
 
 [Read the real metadata source](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/tools/github_public_metrics.py) · [LogSentry investigation limits](https://github.com/vishwasaithalz/LogSentry/pull/2) · [All repositories](https://github.com/vishwasaithalz?tab=repositories) · [Workshop](https://karma-ops-monitor.vercel.app)
 
-**More experiments:** [Flagship API](https://github.com/vishwasaithalz/flagship-api) · [Next.js Boilerplate](https://github.com/vishwasaithalz/nextjs-boilerplate) · [GitHub Actions](https://github.com/vishwasaithalz/vishwasaithalz/actions)
+**More experiments:** [Flagship API demo](https://flagship-api.vercel.app/) · [Next.js Boilerplate demo](https://nextjs-boilerplate-yyyh1.vercel.app/) · [GitHub Actions](https://github.com/vishwasaithalz/vishwasaithalz/actions)
 
 </details>
 
