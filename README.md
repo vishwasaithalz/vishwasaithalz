@@ -6,7 +6,7 @@
 
 ### BOOTDISK · VISHWAS.EXE · SYSTEM ONLINE
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="70%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK experience." /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/afterhours-cybercafe-cd.png" width="90%" alt="Vishwas Aithal original illustrated retro desktop computer. PRESS START to open the interactive BOOTDISK experience." /></a></p>
 
 ### [▶ PRESS START · BOOT THE COMPUTER](https://vishwasaithalz.github.io/vishwasaithalz/)
 
@@ -47,10 +47,10 @@ I work on defensive security tooling, API design, and reproducible automation. H
 
 
 <p align="center">
-<a href="https://github.com/vishwasaithalz?tab=repositories"><img src="assets/amber-readme/nav-code.svg" width="23%" alt="Explore GitHub source code" /></a>
-<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/nav-yyyh.svg" width="23%" alt="Visit YinYangYoHackers" /></a>
-<a href="https://www.linkedin.com/in/vishwas-aithal"><img src="assets/amber-readme/nav-linkedin.svg" width="23%" alt="Visit LinkedIn" /></a>
-<a href="https://www.youtube.com/@vishwasaithalz"><img src="assets/amber-readme/nav-youtube.svg" width="23%" alt="Visit YouTube" /></a>
+<a href="https://github.com/vishwasaithalz?tab=repositories"><img src="assets/amber-readme/nav-code.svg" width="24%" alt="Explore GitHub source code" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/nav-yyyh.svg" width="24%" alt="Visit YinYangYoHackers" /></a>
+<a href="https://www.linkedin.com/in/vishwas-aithal"><img src="assets/amber-readme/nav-linkedin.svg" width="24%" alt="Visit LinkedIn" /></a>
+<a href="https://www.youtube.com/@vishwasaithalz"><img src="assets/amber-readme/nav-youtube.svg" width="24%" alt="Visit YouTube" /></a>
 </p>
 
 > **I started by exploring every corner of a Windows desktop.** Windows desktops, Winamp playlists, virtual drives, compressed game folders, Saturday morning cartoons, a 2013 tech blog, and a stubborn curiosity about how computers work. Today that curiosity shows up as defensive security tools, websites, automation and experiments you can actually inspect. **The wallpaper changed. The curiosity didn't.**
@@ -129,12 +129,12 @@ Still curious. Still building. Still pressing every button.
 The three engineering showcase repos appear above. Open this archive to explore additional projects and original interactive experiments.
 
 <details>\n<summary><strong>Open the full six-project icon gallery</strong></summary>\n\n<p align="center">
-<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="48%" alt="LogSentry, open defensive Windows event project" /></a>
-<a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="48%" alt="Recon Lite, open public security signals demo" /></a>
-<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="48%" alt="AI Automation Lab, open reproducible workflow project" /></a>
-<a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="48%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
-<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/tiles-yyyh.svg" width="48%" alt="YinYangYoHackers, open the public learning site" /></a>
-<a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/tiles-karma-ops.svg" width="48%" alt="Vishwas Aithal Ops, open the portfolio workshop" /></a>
+<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="49%" alt="LogSentry, open defensive Windows event project" /></a>
+<a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="49%" alt="Recon Lite, open public security signals demo" /></a>
+<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="49%" alt="AI Automation Lab, open reproducible workflow project" /></a>
+<a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="49%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/tiles-yyyh.svg" width="49%" alt="YinYangYoHackers, open the public learning site" /></a>
+<a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/tiles-karma-ops.svg" width="49%" alt="Vishwas Aithal Ops, open the portfolio workshop" /></a>
 </p>\n\n</details>
 
 <details>
@@ -160,7 +160,7 @@ Public homepages were inspected in a browser on 2026-11-06. A working landing pa
 
 ## 💥 EXTRA PACK 02 / THE OVERLOAD COMPUTER
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover-cd.png" width="70%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover-cd.png" width="90%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a></p>
 
 The after-school PC, now with more buttons than anyone reasonably needs. **This expansion contains playable original Minesweeper and Pong, a working pixel painting canvas with PNG export, a playful PC parts selector, a safe terminal, a visual-only defrag toy, a retro BIOS boot screen, an XP-style fake welcome screen, an original screensaver and user-triggered synthesized boot tones.**
 
@@ -203,7 +203,7 @@ The after-school PC, now with more buttons than anyone reasonably needs. **This 
 
 ## 🏛️ BONUS DISC / THE INTERNET MUSEUM
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover-cd.png" width="70%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover-cd.png" width="90%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a></p>
 
 **102 memory files, seven collections, two playable mini-games and four desktop themes.** Open the archive, search for classic software and cartoons, collect favorites locally or find the secret keyboard Easter egg. It is a tribute to the PC culture that shaped my curiosity, not an installer archive.
 
@@ -279,8 +279,8 @@ The GitHub graph powers this animation. The clickable Snake game has keyboard co
 <sub>Prefer the code to the games? <a href="#vx-engineering">OPEN THE ENGINEERING NOTES</a>.</sub>
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/karma-live-chat.svg" width="48%" alt="Open the scripted interactive archive chat" /></a>
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/karma-terminal-launcher.svg" width="48%" alt="Open the interactive simulated DOS terminal" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat"><img src="assets/karma-live-chat.svg" width="49%" alt="Open the scripted interactive archive chat" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal"><img src="assets/karma-terminal-launcher.svg" width="49%" alt="Open the interactive simulated DOS terminal" /></a>
 </p>
 
 <p align="center">
@@ -331,8 +331,8 @@ python tools/github_public_metrics.py
 **Work first. Play after. Or don't.** Pinball, Snake, roulette, the chat and terminal all live inside the actual [Arcade](https://vishwasaithalz.github.io/vishwasaithalz/arcade/). No dead-button museum pieces.
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball"><img src="assets/amber-readme/nav-pinball.svg" width="48%" alt="Play original physics-based pinball" /></a>
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette"><img src="assets/amber-readme/nav-arcade.svg" width="48%" alt="Explore a randomly selected real GitHub project" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball"><img src="assets/amber-readme/nav-pinball.svg" width="49%" alt="Play original physics-based pinball" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette"><img src="assets/amber-readme/nav-arcade.svg" width="49%" alt="Explore a randomly selected real GitHub project" /></a>
 </p>
 
 **QUICK LAUNCH:** [🎱 Pinball](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#pinball) · [🐍 Snake](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake) · [🎲 Project Roulette](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#roulette) · [💬 Chat](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#chat) · [⌨️ Terminal](https://vishwasaithalz.github.io/vishwasaithalz/arcade/#terminal)
@@ -341,12 +341,12 @@ python tools/github_public_metrics.py
 <summary><strong>🎞 OPEN SIX ORIGINAL PROJECT ANIMATIONS</strong></summary>
 
 <p align="center">
-<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/arcade-gifs/logsentry.gif" width="31%" alt="LogSentry themed animation" /></a>
-<a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="31%" alt="Recon Lite themed animation" /></a>
-<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="31%" alt="Automation Lab themed animation" /></a>
-<a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="31%" alt="CyberPlayground themed animation" /></a>
-<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/arcade-gifs/yyyh.gif" width="31%" alt="YinYangYoHackers themed animation" /></a>
-<a href="https://karma-ops-monitor.vercel.app"><img src="assets/arcade-gifs/karma-ops.gif" width="31%" alt="Portfolio workshop themed animation" /></a>
+<a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/arcade-gifs/logsentry.gif" width="32%" alt="LogSentry themed animation" /></a>
+<a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="32%" alt="Recon Lite themed animation" /></a>
+<a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="32%" alt="Automation Lab themed animation" /></a>
+<a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="32%" alt="CyberPlayground themed animation" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/arcade-gifs/yyyh.gif" width="32%" alt="YinYangYoHackers themed animation" /></a>
+<a href="https://karma-ops-monitor.vercel.app"><img src="assets/arcade-gifs/karma-ops.gif" width="32%" alt="Portfolio workshop themed animation" /></a>
 </p>
 
 Original themed graphics, not live security findings or measured production performance.
@@ -356,12 +356,12 @@ Original themed graphics, not live security findings or measured production perf
 ## 🎞️ 08 / THE SCREENSAVER VAULT
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="56%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="80%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
 </p>
 
 <details>
 <summary><strong>🪐 UNLOCK THE ORBITAL ARTWORK</strong></summary>
-<p align="center"><img src="assets/karma-orbit.svg" width="75%" alt="Original project-orbit illustration" /></p>
+<p align="center"><img src="assets/karma-orbit.svg" width="90%" alt="Original project-orbit illustration" /></p>
 </details>
 
 <a id="vx-contact"></a>
@@ -371,7 +371,7 @@ Original themed graphics, not live security findings or measured production perf
 ## 💌 09 / OPEN COMMUNICATIONS
 
 <p align="center">
-<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="76%" alt="Animated original communications console; open LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="90%" alt="Animated original communications console; open LinkedIn" /></a>
 </p>
 
 <p align="center">
