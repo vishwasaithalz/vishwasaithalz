@@ -23,6 +23,8 @@
 </p>
 <!-- VISHWAS.EXE UNIFIED THEME END -->
 
+**🎬 KARMA Security Lab: [Watch the six published project and blog videos](https://www.youtube.com/playlist?list=PLRCKzEi5EUOs) · [Get every original source link](https://vishwasaithalz.github.io/vishwasaithalz/youtube/)**
+
 ## START HERE / THREE FLAGSHIP PROJECTS
 
 My flagship projects bring together interactive cybersecurity education, defensive security tooling and reproducible automation. Explore the games, source code and engineering evidence.
