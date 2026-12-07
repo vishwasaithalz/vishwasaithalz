@@ -23,19 +23,19 @@
 </p>
 <!-- VISHWAS.EXE UNIFIED THEME END -->
 
-## START HERE / THREE ENGINEERING BUILDS
+## START HERE / THREE FLAGSHIP PROJECTS
 
-I work on defensive security tooling, API design, and reproducible automation. Here are three repositories where you can inspect the code and tests, not just screenshots.
+My flagship projects bring together interactive cybersecurity education, defensive security tooling and reproducible automation. Explore the games, source code and engineering evidence.
 
 | Project | Engineering evidence | Source |
 | :-- | :-- | :-- |
 | **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source](https://github.com/vishwasaithalz/LogSentry) · [Real CLI demo](https://github.com/vishwasaithalz/LogSentry#real-logsentry-cli-demonstration) |
-| **Flagship API** | Node.js HTTP service, request validation, consistent errors, integration tests | [Source](https://github.com/vishwasaithalz/flagship-api) · [Real HTTP demo](https://github.com/vishwasaithalz/flagship-api#working-api-demo) |
+| **CyberPlayground** | Interactive browser-based cybersecurity education and hands-on learning | [Source](https://github.com/vishwasaithalz/CyberPlayground) · [Explore the playground](https://cyber-playground-nu.vercel.app/) |
 | **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Real workflow demo](https://github.com/vishwasaithalz/AI-Automation-Lab#real-automation-cli-demonstration) |
 
-**Evidence:** Each showcase README now contains a GIF generated from actual local program output with passing GitHub Actions tests. The automation demo explicitly uses a mock provider, not live model inference.
+**Evidence:** LogSentry and AI Automation Lab feature recorded local CLI demonstrations. CyberPlayground offers browser-based educational labs. The automation CLI uses a mock provider, not live model inference.
 
-**Other work:** [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
+**Other work:** [Flagship API](https://github.com/vishwasaithalz/flagship-api) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [NetMirror](https://netmirror.fit/) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
 
 **Production engineering case study:** [Cloudflare Workers, DNSSEC, 106-page sitemap verification and Google indexing limitations](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/case-studies/netmirror-cloudflare-2026.md). Includes a real production-verification summary and clearly stated limits. Detailed CI receipts are retained in the private engineering repository.
 
