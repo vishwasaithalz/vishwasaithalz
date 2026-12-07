@@ -23,7 +23,7 @@
 </p>
 <!-- VISHWAS.EXE UNIFIED THEME END -->
 
-**🎬 KARMA Security Lab: [Watch the six published project and blog videos](https://www.youtube.com/playlist?list=PLRCKzEi5EUOs) · [Get every original source link](https://vishwasaithalz.github.io/vishwasaithalz/youtube/)**
+**🎬 KARMA Security Lab: [Watch the project and blog video series](https://www.youtube.com/playlist?list=PLRCKzEi5EUOs) · [Get every original source link](https://vishwasaithalz.github.io/vishwasaithalz/youtube/)**
 
 ## START HERE / THREE FLAGSHIP PROJECTS
 
