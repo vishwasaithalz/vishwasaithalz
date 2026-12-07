@@ -15,14 +15,14 @@
 <text x="24" y="145" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">PUBLIC REPOSITORY LANGUAGE BREAKDOWN</text>
 <rect x="24" y="177" width="952" height="12" rx="6" fill="#263449"/>
 <clipPath id="barClip"><rect x="24" y="177" width="952" height="12" rx="6"/></clipPath>
-<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="719.08" height="12" fill="#3178c6"/><rect x="743.08" y="177" width="113.75" height="12" fill="#e34f26"/><rect x="856.84" y="177" width="53.08" height="12" fill="#3776ab"/><rect x="909.92" y="177" width="47.92" height="12" fill="#d8b52b"/><rect x="957.84" y="177" width="15.46" height="12" fill="#663399"/><rect x="973.30" y="177" width="2.70" height="12" fill="#8b9bb4"/></g>
+<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="717.51" height="12" fill="#3178c6"/><rect x="741.51" y="177" width="113.50" height="12" fill="#e34f26"/><rect x="855.01" y="177" width="55.05" height="12" fill="#3776ab"/><rect x="910.06" y="177" width="47.81" height="12" fill="#d8b52b"/><rect x="957.88" y="177" width="15.43" height="12" fill="#663399"/><rect x="973.30" y="177" width="2.70" height="12" fill="#8b9bb4"/></g>
 <circle cx="26" cy="218" r="5" fill="#3178c6"/>
   <text x="39" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">TypeScript</text>
-  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">75.5%</text><circle cx="346" cy="218" r="5" fill="#e34f26"/>
+  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">75.4%</text><circle cx="346" cy="218" r="5" fill="#e34f26"/>
   <text x="359" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">HTML</text>
   <text x="466" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">11.9%</text><circle cx="666" cy="218" r="5" fill="#3776ab"/>
   <text x="679" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">Python</text>
-  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.6%</text><circle cx="26" cy="245" r="5" fill="#d8b52b"/>
+  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.8%</text><circle cx="26" cy="245" r="5" fill="#d8b52b"/>
   <text x="39" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
   <text x="146" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.0%</text><circle cx="346" cy="245" r="5" fill="#663399"/>
   <text x="359" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">CSS</text>
