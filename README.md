@@ -128,14 +128,19 @@ Still curious. Still building. Still pressing every button.
 
 The three engineering showcase repos appear above. Open this archive to explore additional projects and original interactive experiments.
 
-<details>\n<summary><strong>Open the full six-project icon gallery</strong></summary>\n\n<p align="center">
+<details>
+<summary><strong>Open the full six-project icon gallery</strong></summary>
+
+<p align="center">
 <a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="49%" alt="LogSentry, open defensive Windows event project" /></a>
 <a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="49%" alt="Recon Lite, open public security signals demo" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="49%" alt="AI Automation Lab, open reproducible workflow project" /></a>
 <a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="49%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
 <a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/tiles-yyyh.svg" width="49%" alt="YinYangYoHackers, open the public learning site" /></a>
 <a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/tiles-karma-ops.svg" width="49%" alt="Vishwas Aithal Ops, open the portfolio workshop" /></a>
-</p>\n\n</details>
+</p>
+
+</details>
 
 <details>
 <summary><strong>🧪 Show the technical details and source links</strong></summary>
@@ -160,7 +165,7 @@ Public homepages were inspected in a browser on 2026-11-06. A working landing pa
 
 ## 💥 EXTRA PACK 02 / THE OVERLOAD COMPUTER
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover-cd.png" width="90%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/overload/"><img src="assets/brand/overload-workbench-cover-cd.png" width="100%" alt="Overload 2.0 original illustrated retro computer with Minesweeper, Pong, pixel paint, PC building, command prompt, defrag visualization, GitHub feed and BIOS features" /></a></p>
 
 The after-school PC, now with more buttons than anyone reasonably needs. **This expansion contains playable original Minesweeper and Pong, a working pixel painting canvas with PNG export, a playful PC parts selector, a safe terminal, a visual-only defrag toy, a retro BIOS boot screen, an XP-style fake welcome screen, an original screensaver and user-triggered synthesized boot tones.**
 
@@ -203,7 +208,7 @@ The after-school PC, now with more buttons than anyone reasonably needs. **This 
 
 ## 🏛️ BONUS DISC / THE INTERNET MUSEUM
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover-cd.png" width="90%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/museum/"><img src="assets/brand/museum-archive-cover-cd.png" width="100%" alt="Original illustrated museum launcher with seven nostalgic memory folders" /></a></p>
 
 **102 memory files, seven collections, two playable mini-games and four desktop themes.** Open the archive, search for classic software and cartoons, collect favorites locally or find the secret keyboard Easter egg. It is a tribute to the PC culture that shaped my curiosity, not an installer archive.
 
@@ -356,12 +361,12 @@ Original themed graphics, not live security findings or measured production perf
 ## 🎞️ 08 / THE SCREENSAVER VAULT
 
 <p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="80%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
+<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="100%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
 </p>
 
 <details>
 <summary><strong>🪐 UNLOCK THE ORBITAL ARTWORK</strong></summary>
-<p align="center"><img src="assets/karma-orbit.svg" width="90%" alt="Original project-orbit illustration" /></p>
+<p align="center"><img src="assets/karma-orbit.svg" width="100%" alt="Original project-orbit illustration" /></p>
 </details>
 
 <a id="vx-contact"></a>
@@ -371,7 +376,7 @@ Original themed graphics, not live security findings or measured production perf
 ## 💌 09 / OPEN COMMUNICATIONS
 
 <p align="center">
-<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="90%" alt="Animated original communications console; open LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/vishwas-aithal/"><img src="assets/karma-comms.svg" width="100%" alt="Animated original communications console; open LinkedIn" /></a>
 </p>
 
 <p align="center">
