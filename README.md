@@ -32,7 +32,7 @@ My flagship projects bring together interactive cybersecurity education, defensi
 | Project | Engineering evidence | Source |
 | :-- | :-- | :-- |
 | **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source](https://github.com/vishwasaithalz/LogSentry) · [Real CLI demo](https://github.com/vishwasaithalz/LogSentry#real-logsentry-cli-demonstration) |
-| **CyberPlayground** | Interactive browser-based cybersecurity education and hands-on learning | [Source](https://github.com/vishwasaithalz/CyberPlayground) · [Explore the playground](https://cyber-playground-nu.vercel.app/) |
+| **CyberPlayground** | Interactive browser-based cybersecurity education and hands-on learning | [Source](https://github.com/vishwasaithalz/CyberPlayground) · [Explore the playground](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/) |
 | **AI Automation Lab** | Local-first AI workflows, real read-only SEO and CI audits, content generation and media tooling | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Automation workbench](https://github.com/vishwasaithalz/AI-Automation-Lab#automation-workbench--start-here) |
 
 **Evidence:** LogSentry and AI Automation Lab feature recorded local CLI demonstrations. CyberPlayground offers browser-based educational labs. The recorded automation CLI demo uses a mock provider. An optional loopback-only local AI adapter is available; a running model server is required. Real read-only SEO and CI checks are also implemented.
@@ -137,7 +137,7 @@ The three engineering showcase repos appear above. Open this archive to explore 
 <a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/amber-readme/tiles-logsentry.svg" width="49%" alt="LogSentry, open defensive Windows event project" /></a>
 <a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="49%" alt="Recon Lite, open public security signals demo" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="49%" alt="AI Automation Lab, open reproducible workflow project" /></a>
-<a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="49%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
+<a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="49%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
 <a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/tiles-yyyh.svg" width="49%" alt="YinYangYoHackers, open the public learning site" /></a>
 <a href="https://karma-ops-monitor.vercel.app"><img src="assets/amber-readme/tiles-karma-ops.svg" width="49%" alt="Vishwas Aithal Ops, open the portfolio workshop" /></a>
 </p>
@@ -152,7 +152,7 @@ The three engineering showcase repos appear above. Open this archive to explore 
 | [LogSentry](https://github.com/vishwasaithalz/LogSentry) | Imported Windows security event analysis | Python CLI, synthetic fixtures, explicit investigation limits |
 | [Recon Lite](https://recon-lite.vercel.app/) | HTTP security-header and response analysis | [Public Signal Room demo](https://recon-lite.vercel.app) |
 | [AI Automation Lab](https://github.com/vishwasaithalz/AI-Automation-Lab) | Local-first AI, SEO, CI and content automation | Mock CLI demo, optional local model provider, read-only adapters |
-| [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) | Browser-based security education | [Public learning labs](https://cyber-playground-nu.vercel.app) |
+| [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) | Browser-based security education | [Public learning labs](https://vishwas-cyber-simulator.karmapsych.chatgpt.site/) |
 | [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) | Cybersecurity learning and technology publishing | [Public website](https://yinyangyohackers.blogspot.com/) |
 | [Vishwas Aithal Ops Monitor](https://karma-ops-monitor.vercel.app/) | Portfolio and engineering operations | [Vishwas Aithal workshop](https://karma-ops-monitor.vercel.app) |
 
@@ -351,7 +351,7 @@ python tools/github_public_metrics.py
 <a href="https://github.com/vishwasaithalz/LogSentry"><img src="assets/arcade-gifs/logsentry.gif" width="32%" alt="LogSentry themed animation" /></a>
 <a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="32%" alt="Recon Lite themed animation" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="32%" alt="Automation Lab themed animation" /></a>
-<a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="32%" alt="CyberPlayground themed animation" /></a>
+<a href="https://vishwas-cyber-simulator.karmapsych.chatgpt.site/"><img src="assets/arcade-gifs/cyberplayground.gif" width="32%" alt="CyberPlayground themed animation" /></a>
 <a href="https://yinyangyohackers.blogspot.com/"><img src="assets/arcade-gifs/yyyh.gif" width="32%" alt="YinYangYoHackers themed animation" /></a>
 <a href="https://karma-ops-monitor.vercel.app"><img src="assets/arcade-gifs/karma-ops.gif" width="32%" alt="Portfolio workshop themed animation" /></a>
 </p>
