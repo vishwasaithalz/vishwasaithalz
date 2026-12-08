@@ -362,10 +362,6 @@ Original themed graphics, not live security findings or measured production perf
 
 ## 🎞️ 08 / THE SCREENSAVER VAULT
 
-<p align="center">
-<a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/"><img src="assets/karma-motion.gif" width="100%" alt="Original animated Vishwas Aithal project signal, linked to the playable arcade" /></a>
-</p>
-
 <details>
 <summary><strong>🪐 UNLOCK THE ORBITAL ARTWORK</strong></summary>
 <p align="center"><img src="assets/karma-orbit.svg" width="100%" alt="Original project-orbit illustration" /></p>
