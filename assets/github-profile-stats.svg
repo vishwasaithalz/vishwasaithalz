@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="286" viewBox="0 0 1000 286" role="img" aria-labelledby="title desc">
 <title id="title">Public GitHub profile statistics and language breakdown</title>
-<desc id="desc">PUBLIC REPOSITORIES: 11. FOLLOWERS: 0. PUBLIC STARS: 0. PUBLIC FORKS: 0. Language percentages are calculated from bytes reported by GitHub for owned public repositories.</desc>
+<desc id="desc">PUBLIC REPOSITORIES: 5. FOLLOWERS: 0. PUBLIC STARS: 0. PUBLIC FORKS: 0. Language percentages are calculated from bytes reported by GitHub for owned public repositories.</desc>
 <rect width="1000" height="286" rx="18" fill="#0b1120"/>
-<text x="24" y="15" fill="#58d8e8" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">PUBLIC PROFILE SNAPSHOT · 2026-12-07</text>
+<text x="24" y="15" fill="#58d8e8" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">PUBLIC PROFILE SNAPSHOT · 2026-12-08</text>
 <g><rect x="24" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
   <text x="40" y="48" fill="#91a4bd" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">PUBLIC REPOSITORIES</text>
-  <text x="40" y="88" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="31" font-weight="700">11</text></g><g><rect x="268" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
+  <text x="40" y="88" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="31" font-weight="700">5</text></g><g><rect x="268" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
   <text x="284" y="48" fill="#91a4bd" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">FOLLOWERS</text>
   <text x="284" y="88" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="31" font-weight="700">0</text></g><g><rect x="512" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
   <text x="528" y="48" fill="#91a4bd" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">PUBLIC STARS</text>
@@ -15,19 +15,19 @@
 <text x="24" y="145" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">PUBLIC REPOSITORY LANGUAGE BREAKDOWN</text>
 <rect x="24" y="177" width="952" height="12" rx="6" fill="#263449"/>
 <clipPath id="barClip"><rect x="24" y="177" width="952" height="12" rx="6"/></clipPath>
-<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="717.51" height="12" fill="#3178c6"/><rect x="741.51" y="177" width="113.50" height="12" fill="#e34f26"/><rect x="855.01" y="177" width="55.05" height="12" fill="#3776ab"/><rect x="910.06" y="177" width="47.81" height="12" fill="#d8b52b"/><rect x="957.88" y="177" width="15.43" height="12" fill="#663399"/><rect x="973.30" y="177" width="2.70" height="12" fill="#8b9bb4"/></g>
-<circle cx="26" cy="218" r="5" fill="#3178c6"/>
-  <text x="39" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">TypeScript</text>
-  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">75.4%</text><circle cx="346" cy="218" r="5" fill="#e34f26"/>
-  <text x="359" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">HTML</text>
-  <text x="466" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">11.9%</text><circle cx="666" cy="218" r="5" fill="#3776ab"/>
+<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="434.97" height="12" fill="#e34f26"/><rect x="458.97" y="177" width="217.12" height="12" fill="#d8b52b"/><rect x="676.08" y="177" width="206.27" height="12" fill="#3776ab"/><rect x="882.35" y="177" width="56.03" height="12" fill="#663399"/><rect x="938.38" y="177" width="25.03" height="12" fill="#3178c6"/><rect x="963.41" y="177" width="12.59" height="12" fill="#8b9bb4"/></g>
+<circle cx="26" cy="218" r="5" fill="#e34f26"/>
+  <text x="39" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">HTML</text>
+  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">45.7%</text><circle cx="346" cy="218" r="5" fill="#d8b52b"/>
+  <text x="359" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
+  <text x="466" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">22.8%</text><circle cx="666" cy="218" r="5" fill="#3776ab"/>
   <text x="679" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">Python</text>
-  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.8%</text><circle cx="26" cy="245" r="5" fill="#d8b52b"/>
-  <text x="39" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
-  <text x="146" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.0%</text><circle cx="346" cy="245" r="5" fill="#663399"/>
-  <text x="359" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">CSS</text>
-  <text x="466" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">1.6%</text><circle cx="666" cy="245" r="5" fill="#8b9bb4"/>
+  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">21.7%</text><circle cx="26" cy="245" r="5" fill="#663399"/>
+  <text x="39" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">CSS</text>
+  <text x="146" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">5.9%</text><circle cx="346" cy="245" r="5" fill="#3178c6"/>
+  <text x="359" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">TypeScript</text>
+  <text x="466" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">2.6%</text><circle cx="666" cy="245" r="5" fill="#8b9bb4"/>
   <text x="679" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">PowerShell</text>
-  <text x="786" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">0.3%</text>
+  <text x="786" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">1.3%</text>
 <text x="976" y="274" text-anchor="end" fill="#71839b" font-family="Arial,sans-serif" font-size="9">Source: GitHub REST API · Public repositories only</text>
 </svg>
