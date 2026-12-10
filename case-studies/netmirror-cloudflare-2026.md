@@ -37,6 +37,14 @@ A working URL is not necessarily an indexed URL. For November 7 through December
 
 Site availability, crawl coverage, search indexing and actual search demand are separate metrics. DNSSEC also secures DNS response integrity, not application authorization or the entire hosting stack.
 
+## December 10 production follow-up
+
+A responsive advertising update completed a Next.js preview build and the existing Cloudflare production build. The deployed advertising script was fetched from the live site and its new placement logic verified. Movie and television details, provider directories, the homepage, news, search and the 404 template were checked in preview. One additional catalog title returned a 404; universal title availability is therefore not established. Advertising delivery and earnings were not measured by these checks.
+
+IndexNow accepted notifications for 11 updated URLs, and the ownership key was independently verified. Google Search Console continued to report the homepage as submitted and indexed, while five sampled secondary pages remained unknown to Google. Submission acceptance is distinct from a successful recrawl or index inclusion.
+
+The release preserved the existing domain, legal-provider destinations and consent controls. No new hosting subscription or production domain was introduced. The existing [streaming-guide hub](https://netmirror.fit/guides/in/where-to-watch) remains the primary editorial discovery entry point.
+
 ## Engineering lesson
 
 **Build, test, document, deploy, verify.** A green badge is useful only when the tests would reliably turn red for a real defect. Coverage belongs in the contract, and successful automation should report its limitations as clearly as its results.
