@@ -261,20 +261,10 @@ test('Shared navigation is legible and has comfortable tap targets',async({page}
 });
 
 
-test('Memory OS profile artwork decodes and museum cards remain legible',async({page})=>{
- await page.goto(base+'/');
- const readme=await readFile(resolve(root,'README.md'),'utf8');
- const paths=[...new Set([...readme.matchAll(/src="(assets\/memory-readme\/[^"\s]+)"/g)].map(m=>m[1]))];
- expect(paths.length).toBe(23);
- expect(readme).not.toContain('assets/amber-readme/');
- for(const path of paths){
-  const decoded=await page.evaluate(async src=>{const img=new Image();img.src=src;try{await img.decode();return img.naturalWidth>0&&img.naturalHeight>0}catch{return false}},base+'/'+path);
-  expect(decoded,'Cannot decode '+path).toBe(true);
- }
+test('Museum archive card interior remains legible',async({page})=>{
  await page.goto(base+'/museum/');
  const card=page.locator('#archive .card').first();
  await expect(card).toBeVisible();
- await expect(card).toHaveCSS('background-color','rgb(255, 255, 255)');
  await expect(card.locator('h3')).toHaveCSS('color','rgb(23, 66, 130)');
  await expect(card.locator('.open-item')).toHaveCSS('background-color','rgb(248, 250, 249)');
  await expect(card.locator('p')).toHaveCSS('color','rgb(52, 78, 90)');

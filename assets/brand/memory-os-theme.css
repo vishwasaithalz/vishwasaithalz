@@ -185,44 +185,6 @@ body.vx-universe.vx-capsule.vx-memory-skin textarea{background:white;color:#172a
 }
 @media(prefers-reduced-motion:reduce){body.vx-universe.vx-memory-skin{background-attachment:scroll}body.vx-universe.vx-museum.vx-memory-skin #archive .card{transition:none!important}}
 
-/* Memory OS readability refinement: remove remaining warm metal, brown desk
-   surfaces and cream labels. Preserve actual light and power controls. */
-body.vx-universe.vx-overload.vx-memory-skin .vx-monitor-frame{
- background:linear-gradient(112deg,#f5f5f2,#d4d9d9 35%,#9caab0 72%,#e1e5e5);
- border-color:#77878e;border-top-color:#fff;border-left-color:#edf3f3;
- box-shadow:inset 4px 4px 4px #ffffffb0,inset -12px -8px 17px #485f6b55,0 8px #82949d,0 13px 2px #173446,0 35px 43px #0006
-}
-body.vx-universe.vx-overload.vx-memory-skin .vx-monitor-neck,
-body.vx-universe.vx-overload.vx-memory-skin .vx-monitor-base{background:linear-gradient(90deg,#a8b7bd,#edf1f1 48%,#8da0aa);border-color:#697e89}
-body.vx-universe.vx-overload.vx-memory-skin .vx-bezel-foot{color:#294c63;filter:none}
-body.vx-universe.vx-overload.vx-memory-skin .vx-v2-keyboard{background:linear-gradient(170deg,#e9efef,#a6b5bb);border-color:#71858e;box-shadow:inset 2px 2px #fff,inset -5px -5px #657c8960,0 7px 5px #0205077a}
-body.vx-universe.vx-overload.vx-memory-skin .vx-v2-keys i{background:linear-gradient(#f8fafa,#bccad0);border-color:#899da6;border-top-color:#fff;box-shadow:0 2px 1px #4b6677}
-body.vx-universe.vx-overload.vx-memory-skin .vx-v2-keyboard-caption{color:#294c63}
-body.vx-universe.vx-overload.vx-memory-skin .vx-desk-surface{background:linear-gradient(90deg,#a8b8ba,#e2e9e9,#97adb1);box-shadow:inset 0 4px #f2f7f7,inset 0 -14px 17px #415d7050,0 8px 9px #0005}
-body.vx-universe.vx-overload.vx-memory-skin .vx-paper-note{background:#f1efe5;color:#153b78;box-shadow:3px 4px #a7b5ba,9px 15px 24px #0005}
-body.vx-universe.vx-overload.vx-memory-skin .vx-paper-note p{color:#435d61}
-body.vx-universe.vx-overload.vx-memory-skin .vx-paper-note:before{background:#e2edf0b0}
-body.vx-universe.vx-overload.vx-memory-skin .vx-floppy-label{background:#f1efe5;color:#153b78}
-body.vx-universe.vx-overload.vx-memory-skin .vx-vintage-caption{color:#e5f4f1}
-body.vx-universe.vx-overload.vx-memory-skin .vx-monitor-glass.vx-screen-off{background:#07141d;box-shadow:inset 0 0 38px #000c}
-body.vx-universe.vx-overload.vx-memory-skin .vx-workbench:before{background:radial-gradient(ellipse at var(--vx-px,35%) 0%,#c1f0ff80,transparent 55%)}
-body.vx-universe.vx-museum.vx-memory-skin .vx-cabinet-file,
-body.vx-universe.vx-museum.vx-memory-skin .vx-cabinet-drawer[aria-pressed=true] .vx-cabinet-file{background:#f1efe5;color:#153b78;border-color:#91a6ad}
-body.vx-universe.vx-museum.vx-memory-skin .vx-archive-cabinet{background:linear-gradient(135deg,#f3f5f5,#c6d1d3 56%,#a8b5b6)}
-body.vx-universe.vx-museum.vx-memory-skin .vx-foyer-top button[aria-pressed=true]{background:#e3e3e3;color:#153b78}
-body.vx-universe.vx-museum.vx-memory-skin #vx-foyer-status{color:#153b78}
-body.vx-universe.vx-museum.vx-memory-skin .window-inner .stats{color:#172a39}
-body.vx-universe.vx-museum.vx-memory-skin .header .badge{color:#274358}
-body.vx-universe.vx-memory-skin :is(.window,.modal) :is(.status,.small,.note){color:#435d61}
-body.vx-universe.vx-memory-skin .window :is(.btn,.button,.controls>button):not([aria-pressed=true]){color:#0c334b}
-body.vx-universe.vx-overload.vx-memory-skin .inner .termline{color:#a9f8c7}
-body.vx-universe.vx-overload.vx-memory-skin .hero .lcd{color:#a9f8c7;border-color:#a1b8bf}
-/* Match the existing tested 4K workstation layout instead of capping at 1440px. */
-@media(min-width:1900px){
- body.vx-universe.vx-overload.vx-memory-skin .shell,
- body.vx-universe.vx-museum.vx-memory-skin .wrap{max-width:none;width:94%;padding-inline:clamp(28px,2vw,90px)}
-}
-
 /* Museum entry interior must be light, not the legacy dark button. */
 body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item{background:#f8faf9!important;background-image:none!important;color:#172a39!important;box-shadow:none!important;border:0!important;border-radius:0!important;text-shadow:none!important;opacity:1!important;text-align:left!important;display:block;width:100%;padding:8px!important;min-height:110px;white-space:normal!important}
 body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:hover,body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:focus-visible{background:#e7f2fa!important;outline:2px solid #167598;outline-offset:1px}
