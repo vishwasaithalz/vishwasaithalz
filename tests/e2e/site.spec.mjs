@@ -276,5 +276,6 @@ test('Memory OS profile artwork decodes and museum cards remain legible',async({
  await expect(card).toBeVisible();
  await expect(card).toHaveCSS('background-color','rgb(255, 255, 255)');
  await expect(card.locator('h3')).toHaveCSS('color','rgb(23, 66, 130)');
- await expect(card.locator('p')).toHaveCSS('color','rgb(67, 93, 97)');
+ await expect(card.locator('.open-item')).toHaveCSS('background-color','rgb(248, 250, 249)');
+ await expect(card.locator('p')).toHaveCSS('color','rgb(52, 78, 90)');
 });

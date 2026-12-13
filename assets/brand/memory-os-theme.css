@@ -222,3 +222,10 @@ body.vx-universe.vx-overload.vx-memory-skin .hero .lcd{color:#a9f8c7;border-colo
  body.vx-universe.vx-overload.vx-memory-skin .shell,
  body.vx-universe.vx-museum.vx-memory-skin .wrap{max-width:none;width:94%;padding-inline:clamp(28px,2vw,90px)}
 }
+
+/* Museum entry interior must be light, not the legacy dark button. */
+body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item{background:#f8faf9!important;background-image:none!important;color:#172a39!important;box-shadow:none!important;border:0!important;border-radius:0!important;text-shadow:none!important;opacity:1!important;text-align:left!important;display:block;width:100%;padding:8px!important;min-height:110px;white-space:normal!important}
+body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:hover,body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:focus-visible{background:#e7f2fa!important;outline:2px solid #167598;outline-offset:1px}
+body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item h3{color:#174282!important;text-shadow:none!important;font-size:16px!important;line-height:1.35!important;opacity:1!important}
+body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item p{color:#344e5a!important;text-shadow:none!important;font-size:14px!important;line-height:1.5!important;opacity:1!important}
+body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:before,body.vx-universe.vx-museum.vx-memory-skin #archive .card button.open-item:after{display:none!important}
