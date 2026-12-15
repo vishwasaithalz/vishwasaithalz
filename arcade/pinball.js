@@ -1,5 +1,5 @@
 "use strict";
-/* Retro Arcade 3.0 | Original, deterministic pinball physics. No external APIs or telemetry. */
+/* KARMA Arcade 3.0 | Original, deterministic pinball physics. No external APIs or telemetry. */
 (() => {
   const canvas = document.querySelector("#pinball-canvas");
   if (!canvas) return;

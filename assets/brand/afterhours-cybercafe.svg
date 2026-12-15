@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="vTitle vDesc">
-<title id="vTitle">Vishwas Aithal | Retro Workbench</title>
-<desc id="vDesc">A handmade retro computer shop scene: textured beige CRT with green DOS boot and original pixel game, Winamp-era equalizer, keyboard and floppy, beside a bold Vishwas Aithal title, period boot tape and modern development status. The header opens an interactive retro website.</desc>
-<defs>
+<title id="vTitle">Vishwas Aithal | After Hours Cybercafe</title>
+<desc id="vDesc">A handmade after-hours computer shop scene: textured beige CRT with green DOS boot and original pixel game, Winamp-era equalizer, keyboard and floppy, beside a bold Vishwas Aithal title, period boot tape and modern development status. The header opens an interactive retro website.</desc>
+<defs><radialGradient id="heroGlow" cx=".22" cy=".40" r=".58"><stop stop-color="#6ee7c7" stop-opacity=".16"/><stop offset=".45" stop-color="#4f72ff" stop-opacity=".07"/><stop offset="1" stop-color="#050914" stop-opacity="0"/></radialGradient><linearGradient id="heroEdge" x1="0" x2="1"><stop stop-color="#72e5c5"/><stop offset=".5" stop-color="#d8a3ff"/><stop offset="1" stop-color="#efc87a"/></linearGradient><pattern id="heroScan" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 3.5H1200" stroke="#fff" stroke-opacity=".025" stroke-width=".5"/></pattern>
 <linearGradient id="room" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#071e26"/><stop offset=".48" stop-color="#07141d"/><stop offset="1" stop-color="#171522"/></linearGradient>
 <radialGradient id="sodium" cx=".19" cy=".19" r=".74"><stop stop-color="#bd835b" stop-opacity=".2"/><stop offset="1" stop-color="#101b23" stop-opacity="0"/></radialGradient>
 <linearGradient id="beige" x1=".07" y1="0" x2="1" y2="1"><stop stop-color="#eee4ce"/><stop offset=".3" stop-color="#cfc3aa"/><stop offset=".71" stop-color="#9c988b"/><stop offset="1" stop-color="#6d736d"/></linearGradient>
@@ -34,7 +34,7 @@
 <path d="M17 53H1182" stroke="#637e70" opacity=".45"/>
 <circle cx="30" cy="29" r="5" fill="#dd715f"/><circle cx="47" cy="29" r="5" fill="#efc87a"/><circle cx="64" cy="29" r="5" fill="#73bfa1"/>
 <text x="85" y="35" font-family="'Courier New',monospace" font-size="15" fill="#d2dacb" letter-spacing="1.3">MY COMPUTER / VISHWAS.EXE</text>
-<text x="1172" y="35" text-anchor="end" font-family="'Courier New',monospace" font-size="13" fill="#e8c89b">RETRO WORKBENCH / VOL. 01</text>
+<text x="1172" y="35" text-anchor="end" font-family="'Courier New',monospace" font-size="13" fill="#e8c89b">AFTER HOURS   23:59  /  VOL. 01</text>
 <rect x="0" y="403" width="1200" height="97" fill="url(#wood)"/>
 <path d="M0 403H1200" stroke="#a27a59" stroke-width="2" opacity=".75"/>
 <path d="M0 438H1200M0 474H1200" stroke="#251c1a" stroke-width="2" opacity=".4"/>
@@ -48,7 +48,7 @@
 <rect x="74" y="105" width="343" height="224" fill="url(#phosphor)"/>
 <rect x="74" y="105" width="343" height="224" fill="url(#glassshine)"/>
 <g class="crt" font-family="'Courier New',monospace">
-<text x="92" y="127" font-size="12" fill="#91bd89">C:\VISHWAS\WORKBENCH\</text>
+<text x="92" y="127" font-size="12" fill="#91bd89">C:\VISHWAS\AFTER_SCHOOL\</text>
 <text x="92" y="150" font-size="15" fill="#d6edbb" font-weight="bold">C:\&gt; dir GAMES /w</text>
 <text x="93" y="172" font-size="13" fill="#9cd89d">SNAKE    CONTRA    TANKS</text>
 <text x="93" y="192" font-size="13" fill="#9cd89d">ARCADE   I.G.I.    LABS</text>
@@ -63,7 +63,7 @@
 <path d="M83 121Q168 87 378 107L410 141Q247 118 83 195Z" fill="#ddf7df" opacity=".055"/>
 </g>
 <rect x="79" y="337" width="353" height="2" fill="#7d7b6b"/>
-<text x="96" y="352" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#5c645b" letter-spacing="2">RETRO 486DX / COLOR CRT</text>
+<text x="96" y="352" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#5c645b" letter-spacing="2">AITHAL 486DX / COLOR CRT</text>
 <circle cx="399" cy="346" r="6" fill="#424c3d"/><circle cx="399" cy="346" r="3" fill="#a6e4ad"/>
 <rect x="92" y="371" width="315" height="13" rx="2" fill="#aea999"/>
 <path d="M140 385H366L395 411H117Z" fill="url(#side)" stroke="#65635a" stroke-width="2"/>
@@ -75,18 +75,18 @@
 <!-- Floating winamp-style original cassette player -->
 <g transform="translate(262 302) rotate(2)">
 <rect x="0" y="0" width="181" height="60" rx="2" fill="#2b3138" stroke="#b0a68b" stroke-width="2"/>
-<rect x="4" y="4" width="173" height="15" fill="#526978"/><text x="11" y="15" font-size="11" font-family="'Courier New',monospace" fill="#f6eed8">TRACKER / DEMO</text>
+<rect x="4" y="4" width="173" height="15" fill="#526978"/><text x="11" y="15" font-size="11" font-family="'Courier New',monospace" fill="#f6eed8">TRACKER / AFTERHOURS</text>
 <rect x="8" y="24" width="162" height="29" fill="#10191a"/>
 <rect class="eq" style="animation-delay:-0.00s" x="77" y="45" width="5.5" height="8" fill="#f4cb78" opacity=".85"/><rect class="eq" style="animation-delay:-0.19s" x="84.8" y="37" width="5.5" height="16" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-0.38s" x="92.6" y="42" width="5.5" height="11" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-0.57s" x="100.4" y="30" width="5.5" height="23" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-0.76s" x="108.2" y="38" width="5.5" height="15" fill="#f4cb78" opacity=".85"/><rect class="eq" style="animation-delay:-0.95s" x="116" y="34" width="5.5" height="19" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-1.14s" x="123.8" y="43" width="5.5" height="10" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-1.33s" x="131.6" y="28" width="5.5" height="25" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-1.52s" x="139.4" y="39" width="5.5" height="14" fill="#f4cb78" opacity=".85"/><rect class="eq" style="animation-delay:-1.71s" x="147.2" y="36" width="5.5" height="17" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-1.90s" x="155" y="46" width="5.5" height="7" fill="#b1d8ad" opacity=".85"/><rect class="eq" style="animation-delay:-2.09s" x="162.8" y="32" width="5.5" height="21" fill="#b1d8ad" opacity=".85"/>
 <text x="12" y="47" font-family="'Courier New',monospace" font-size="10" fill="#c3dca7">▶ 001 / LOADING</text>
 </g>
 <!-- Right side art direction and readable type -->
-<text x="522" y="91" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#e1c997" letter-spacing="2.2">BUILD. TEST. LEARN.</text>
+<text x="522" y="91" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#e1c997" letter-spacing="2.2">THE KID WHO CLICKED EVERY ICON</text>
 <text x="514" y="186" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="87" letter-spacing="-5.8" fill="#f6f1dd">VISHWAS</text>
 <text x="514" y="274" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="87" letter-spacing="-5.8" fill="#f6f1dd">AITHAL</text>
 <path d="M522 291H1164" stroke="#97baaa" stroke-width="2" opacity=".85"/>
-<text x="523" y="321" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#a6e3b3" letter-spacing="1.7">SOFTWARE / DEFENSIVE SECURITY</text>
-<text x="525" y="353" font-family="'Courier New',monospace" font-size="14" fill="#c5d0c6">CODE  /  SECURITY  /  AUTOMATION  /  BUILD</text>
+<text x="523" y="321" font-family="'Courier New',monospace" font-size="17" font-weight="bold" fill="#a6e3b3" letter-spacing="1.7">THE CYBERCAFÉ KID / ALWAYS CURIOUS</text>
+<text x="525" y="353" font-family="'Courier New',monospace" font-size="14" fill="#c5d0c6">1998  CRT  /  2004  CYBERCAFÉ  /  2013  BLOGGER  /  NOW  BUILDER</text>
 <g transform="translate(521 376)">
 <rect x="0" y="0" width="181" height="46" rx="3" fill="#d5bd83" stroke="#f1dbaa"/>
 <text x="14" y="19" font-family="'Courier New',monospace" font-size="12" font-weight="bold" fill="#243a33">PRESS START</text>
@@ -97,9 +97,9 @@
 <text x="0" y="33" font-family="'Courier New',monospace" font-size="12" fill="#b5d0c6">REAL TOOLS. ORIGINAL GAMES.</text>
 </g>
 <path d="M522 443H1167" stroke="#778c7e" opacity=".38"/>
-<text x="522" y="467" font-family="'Courier New',monospace" font-size="13" fill="#bca988" letter-spacing="1">PLAYLIST: RETRO COMPUTING / GAMES / PYTHON / SECURITY</text>
+<text x="522" y="467" font-family="'Courier New',monospace" font-size="13" fill="#bca988" letter-spacing="1">PLAYLIST: WINDOWS 95 / WINAMP / SNAKE / BLOGGER / PYTHON / SECURITY</text>
 <text x="1165" y="490" text-anchor="end" font-family="'Courier New',monospace" font-size="10" fill="#8da197">ORIGINAL ART • REDUCED-MOTION FRIENDLY</text>
 <rect width="1200" height="500" rx="9" fill="#c1b7a9" opacity=".043" filter="url(#grit)"/>
 <path d="M9 487H1191" stroke="#5e786b" opacity=".5"/>
 <circle cx="11" cy="470" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="57" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="103" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="149" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="195" cy="473" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="241" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="287" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="333" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="379" cy="476" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="425" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="471" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="517" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="563" cy="470" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="609" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="655" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="701" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="747" cy="473" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="793" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="839" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="885" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="931" cy="476" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="977" cy="470" r="2" fill="#688078" opacity=".7"/><circle cx="1023" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="1069" cy="476" r="2" fill="#688078" opacity=".7"/><circle cx="1115" cy="470" r="2" fill="#b8d8b8" opacity=".7"/><circle cx="1161" cy="473" r="2" fill="#688078" opacity=".7"/><circle cx="1207" cy="476" r="2" fill="#688078" opacity=".7"/>
-</svg>
+<rect width="1200" height="500" fill="url(#heroGlow)" pointer-events="none"/><rect width="1200" height="500" fill="url(#heroScan)" opacity=".42" pointer-events="none"/><rect x="8" y="8" width="1184" height="484" rx="16" fill="none" stroke="url(#heroEdge)" stroke-width="1.5" stroke-opacity=".52"/><g font-family="Consolas,'Courier New',monospace"><rect x="923" y="18" width="247" height="29" rx="5" fill="#07141d" fill-opacity=".88" stroke="#73bfa1" stroke-opacity=".6"/><circle cx="944" cy="32.5" r="4" fill="#73bfa1"/><text x="957" y="37" font-size="11" fill="#d2dacb" letter-spacing=".8">BUILD 1995.10.02 / ONLINE</text></g></svg>

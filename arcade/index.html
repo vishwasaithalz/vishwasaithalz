@@ -1,2 +1,98 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Retro Workbench | Pinball</title><link rel="stylesheet" href="../style.css"><script src="pinball.js" defer></script></head><body><main><header><a href="../">RETRO WORKBENCH</a> / ARCADE</header><section id="pinball"><h1>Pinball</h1><p>Original browser-based game. A/D or arrow keys to flip, Space to launch, P to pause. Touch controls are available below.</p><div class="score"><span>SCORE <strong id="pinball-score">00000</strong></span><span>BALLS <strong id="pinball-lives">3</strong></span><span id="pinball-status" aria-live="polite">READY</span></div><canvas id="pinball-canvas" width="560" height="690" tabindex="0" aria-label="Interactive pinball table"></canvas><div class="controls"><button id="pinball-launch" type="button">Launch</button><button id="pinball-reset" type="button">Reset</button><button id="pinball-pause" type="button">Pause</button></div><div class="controls flippers"><button type="button" data-flipper="left">Left flipper</button><button type="button" data-flipper="right">Right flipper</button></div></section><footer><a href="../">Back to projects</a></footer></main></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Vishwas Aithal is an original interactive security and automation project arcade: a scripted origin-story chat, terminal explorer, playable Snake, original pinball, and project roulette.">
+  <meta name="theme-color" content="#0b1b30">
+  <title>VISHWAS.EXE | ARCADE 3.0</title>
+  <link rel="stylesheet" href="./styles.css">
+<link rel="stylesheet" href="../assets/brand/retro-shell.css"><link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg"></head>
+<body class="vx-universe"><nav class="vx-global-nav" aria-label="VISHWAS.EXE global navigation"><a class="vx-brand" href="../"><span aria-hidden="true">▦</span> <strong>VISHWAS.EXE</strong><span> / SYSTEM 98.NOW</span></a><div class="vx-links"><a href="../">💾 BOOT</a><a href="../memory/">🖥️ MEMORY</a><a href="../museum/">📼 MUSEUM</a><a href="../arcade/" aria-current="page">🎮 ARCADE</a><a href="../overload/">💥 OVERLOAD</a><a href="../overload/game-room.html">🕹️ GAMES</a><a href="../overload/tracker.html">🎚️ TRACKER</a><a href="../overload/network.html">📡 NETWORK</a><a href="../overload/capsule.html">💿 FLOPPY</a><a href="https://github.com/vishwasaithalz">⌨️ GITHUB</a></div><span class="vx-indicator">● ONLINE</span></nav>
+  <div class="sky" aria-hidden="true"></div>
+  <div class="shell">
+    <header class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> SYSTEM ONLINE <span class="sep">/</span> ORIGINAL WEB ARCADE <span class="sep">/</span> 2013 TO NOW</div>
+      <h1>Vishwas Aithal<span> / ARCADE</span></h1>
+      <p class="lead">One browser. Five doors. A thousand unfinished ideas that became working projects.</p>
+      <div class="hero-actions">
+        <a href="https://github.com/vishwasaithalz" class="hero-link">↖ GitHub home</a>
+        <a href="https://github.com/vishwasaithalz?tab=repositories" class="hero-link alt">Explore public builds ↗</a>
+      </div>
+    </header>
+    <nav class="tabs" aria-label="Vishwas Aithal interactive modes">
+      <button class="tab active" type="button" data-tab="chat" aria-controls="chat" aria-selected="true">💬 STORY CHAT</button>
+      <button class="tab" type="button" data-tab="terminal" aria-controls="terminal" aria-selected="false">⌨ TERMINAL</button>
+      <button class="tab" type="button" data-tab="snake" aria-controls="snake" aria-selected="false">🐍 SNAKE</button>
+      <button class="tab" type="button" data-tab="pinball" aria-controls="pinball" aria-selected="false">🕹 PINBALL</button>
+      <button class="tab" type="button" data-tab="roulette" aria-controls="roulette" aria-selected="false">🎲 PROJECT ROULETTE</button>
+    </nav>
+    <main>
+      <section class="panel active" id="chat" aria-labelledby="chat-heading">
+        <div class="panel-heading"><div><div class="tag pink">CHAPTER 01 / MEMORY LANE</div><h2 id="chat-heading">Talk to the timeline</h2></div><div class="status">● SCRIPTED LOCAL CHAT</div></div>
+        <p class="note">A playful, interactive story. Replies are prewritten and run entirely in your browser. This is not an AI chatbot or a conversation with a real person.</p>
+        <div class="chat-window">
+          <div class="chat-top"><span class="avatar">V</span><div><strong>Vishwas Aithal / ARCHIVE</strong><small>Interactive story guide, not an AI assistant</small></div><span class="signal">ONLINE</span></div>
+          <div id="chat-log" class="chat-log" role="log" aria-live="polite" aria-relevant="additions"></div>
+          <div id="typing" class="typing" aria-live="polite" hidden>Archive is typing <span>● ● ●</span></div>
+          <div class="quick" aria-label="Suggested conversation topics">
+            <button type="button" data-prompt="tour">🎞 START TOUR</button><button type="button" data-prompt="next">⏭ NEXT CHAPTER</button><button type="button" data-prompt="2013">🌗 2013</button><button type="button" data-prompt="security">🛡 SECURITY</button><button type="button" data-prompt="automation">🤖 AUTOMATION</button><button type="button" data-prompt="projects">🚀 PROJECTS</button><button type="button" data-prompt="why karma">✨ ABOUT</button><button type="button" id="chat-reset">↺ RESTART CHAT</button>
+          </div>
+          <form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input">Message to scripted archive</label><input id="chat-input" maxlength="160" autocomplete="off" placeholder="Ask about 2013, projects, security..." required><button type="submit">SEND ↗</button></form>
+        </div>
+      </section>
+      <section class="panel" id="terminal" aria-labelledby="terminal-heading" hidden>
+        <div class="panel-heading"><div><div class="tag cyan">CHAPTER 02 / ROOT ACCESS TO STORIES</div><h2 id="terminal-heading">Vishwas Aithal Terminal</h2></div><div class="status">● READ ONLY</div></div>
+        <p class="note">This terminal is a self-contained project explorer. It does not execute shell commands, access your computer, or contact a server.</p>
+        <div class="terminal">
+          <div class="term-bar"><span class="dots">● ● ●</span> vishwas@github : ~/builds <span class="term-state">LOCAL MODE</span></div>
+          <div id="term-output" class="term-output" role="log" aria-live="polite" aria-relevant="additions"></div>
+          <form id="term-form" class="term-form"><span aria-hidden="true" class="prompt">vishwas@github:~$</span><label class="sr-only" for="term-input">Enter an explorer command</label><input id="term-input" autocomplete="off" spellcheck="false" placeholder="help" maxlength="100" required></form>
+        </div>
+        <div class="quick" aria-label="Terminal shortcuts"><button type="button" data-command="help">help</button><button type="button" data-command="projects">projects</button><button type="button" data-command="tree">tree</button><button type="button" data-command="story">story</button><button type="button" data-command="status">status</button><button type="button" data-command="history">history</button><button type="button" data-command="clear">clear</button><button type="button" id="term-copy">COPY SESSION</button></div><p class="note">Use ↑ and ↓ for command history. Press Tab to complete known commands.</p>
+      </section>
+      <section class="panel" id="snake" aria-labelledby="snake-heading" hidden>
+        <div class="panel-heading"><div><div class="tag lime">CHAPTER 03 / THE CONTRIBUTION ARCADE</div><h2 id="snake-heading">Snake: Commit Quest</h2></div><div class="status">● PLAYABLE, OFFLINE</div></div>
+        <p class="note">An original arcade companion to the real GitHub contribution-snake graphic. Collect commits, dodge the walls and don't bite the tail. No score is uploaded or tracked.</p>
+        <div class="score-bar"><span>SCORE <strong id="score">000</strong></span><span>BEST THIS VISIT <strong id="best">000</strong></span><span id="game-status">READY</span></div>
+        <canvas id="game" width="560" height="336" tabindex="0" aria-label="Snake game playfield. Use arrow keys or WASD. A touch control pad is below."></canvas>
+        <div class="game-actions"><button id="start-game" type="button">▶ START / RESTART</button><button id="pause-game" type="button">Ⅱ PAUSE</button><span>ARROWS / WASD</span></div>
+        <div class="pad" aria-label="Touch game controls"><button type="button" data-dir="up" aria-label="Move up">↑</button><div><button type="button" data-dir="left" aria-label="Move left">←</button><button type="button" data-dir="down" aria-label="Move down">↓</button><button type="button" data-dir="right" aria-label="Move right">→</button></div></div>
+      </section>
+      <section class="panel" id="pinball" aria-labelledby="pinball-heading" hidden>
+        <div class="panel-heading"><div><div class="tag pink">CHAPTER 04 / CLASSIC ARCADE LAB</div><h2 id="pinball-heading">Pinball: Vishwas Aithal 198X</h2></div><div class="status">● REAL PHYSICS / LOCAL GAME</div></div>
+        <p class="note">Original five-bumper pinball table with gravity, collisions, bounce sparks, left and right flippers, launch, pause, three lives and a score. Runs in your browser only.</p>
+        <div class="score-bar"><span>SCORE <strong id="pinball-score">00000</strong></span><span>BALLS LEFT <strong id="pinball-lives">3</strong></span><span id="pinball-status">READY</span></div>
+        <canvas id="pinball-canvas" width="560" height="690" tabindex="0" aria-label="Pinball table with five bumpers and two flippers. Press left and right arrow keys or A and D, Space to launch, P to pause. Touch buttons below are supported."></canvas>
+        <div class="game-actions"><button id="pinball-launch" type="button">🚀 LAUNCH</button><button id="pinball-reset" type="button">↻ RESET</button><button id="pinball-pause" type="button">Ⅱ PAUSE</button></div>
+        <div class="pinball-touch" aria-label="Touch pinball flippers"><button type="button" data-flipper="left" aria-label="Hold the left flipper">◀ LEFT FLIPPER</button><button type="button" data-flipper="right" aria-label="Hold the right flipper">RIGHT FLIPPER ▶</button></div>
+        <p class="note"><strong>Keyboard:</strong> A/D or left/right arrows to flip, Space to launch, P to pause. <strong>Phone:</strong> press and hold flipper buttons. No scores are sent anywhere.</p>
+      </section>
+      <section class="panel" id="roulette" aria-labelledby="roulette-heading" hidden>
+        <div class="panel-heading"><div><div class="tag yellow">CHAPTER 05 / THE PROJECT GENERATOR</div><h2 id="roulette-heading">Find your next rabbit hole</h2></div><div class="status">● NO TRACKING</div></div>
+        <p class="note">Explore one real public project at random. There are no paid links, simulated ratings or fictional accomplishments.</p>
+        <div class="roulette-card"><div id="roulette-icon" class="roulette-icon">🎲</div><div class="roulette-eyebrow" id="roulette-type">Vishwas Aithal PROJECT SELECTOR</div><h3 id="roulette-name">Choose your adventure</h3><p id="roulette-desc">Hit the button to pick one of six public projects.</p><a id="roulette-link" href="https://github.com/vishwasaithalz" target="_blank" rel="noopener noreferrer">EXPLORE PROJECT ↗</a></div>
+        <button id="spin" class="spin" type="button">🎰 SURPRISE ME</button>
+      </section>
+    </main>
+    <section id="project-motion" class="motion-section" aria-labelledby="motion-heading">
+      <div class="panel-heading"><div><div class="tag cyan">SIX WORLDS / SIX ANIMATIONS</div><h2 id="motion-heading">The original motion gallery</h2></div><div class="status">● ORIGINAL PIXEL MOTION</div></div>
+      <p class="note">Six independently animated pixel scenes, rendered as looping GIFs for this arcade. Each tile links to an actual public project. All previews have accessible labels and still-image fallbacks.</p>
+      <div class="gif-gallery">
+        <a href="https://github.com/vishwasaithalz/LogSentry" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/logsentry.gif" data-fallback="../assets/tiles/logsentry.svg" alt="LogSentry: a pink moving incident-review highlight scans six mock event rows"><span>🛡️ LogSentry / Event Scanner <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+        <a href="https://recon-lite.vercel.app" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/recon-lite.gif" data-fallback="../assets/tiles/recon-lite.svg" alt="Recon Lite: a cyan scanner sweeps across five sample response-header checks"><span>🔎 Recon Lite / Header Sweep <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+        <a href="https://github.com/vishwasaithalz/AI-Automation-Lab" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/automation-lab.gif" data-fallback="../assets/tiles/automation-lab.svg" alt="Automation Lab: a green signal travels from input to mock processor to output"><span>🤖 AI Lab / Workflow Pulse <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+        <a href="https://cyber-playground-nu.vercel.app" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/cyberplayground.gif" data-fallback="../assets/tiles/cyberplayground.svg" alt="CyberPlayground: a pink pixel character runs and jumps through a safe arcade training level"><span>🎮 CyberPlayground / Pixel Runner <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+        <a href="https://yyyh-phi.vercel.app" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/yyyh.gif" data-fallback="../assets/tiles/yyyh.svg" alt="YinYangYoHackers: a colorful retro spinner rotates around a nostalgic 2013 archive"><span>🌗 YYYH / Time Machine <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+        <a href="../" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" src="../assets/arcade-gifs/karma-ops.gif" data-fallback="../assets/tiles/karma-ops.svg" alt="Retro Workbench: a green radar sweep passes four pulsing orbiting project signals"><span>🛰️ Retro Workbench / Radar Sweep <i class="gallery-arrow" aria-hidden="true">↗</i></span></a>
+      </div>
+      <div class="feature-ribbon"><a href="#pinball">🕹 Play pinball</a><a href="#snake">🐍 Play Snake</a><a href="#terminal">⌨ Open terminal</a><a href="#chat">💬 Story chat</a></div>
+    </section>
+    <footer><div>MADE FOR THE CURIOUS <span>✦</span> BUILT WITHOUT TELEMETRY</div><p>GitHub READMEs cannot execute interactive JavaScript. This companion site provides the buttons, chat and keyboard controls instead.</p><a href="https://github.com/vishwasaithalz/vishwasaithalz">Source and project notes ↗</a></footer>
+  </div>
+  <script src="./app.js" defer></script>
+  <script src="./pinball.js" defer></script>
+<script src="../assets/brand/new-tabs.js" defer></script>
+</body>
+</html>

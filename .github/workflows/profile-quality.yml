@@ -1,0 +1,70 @@
+name: VISHWAS.EXE Profile Quality
+on:
+  push:
+    paths:
+      - README.md
+      - assets/**
+      - tools/**
+      - .github/workflows/profile-quality.yml
+  pull_request:
+    paths:
+      - README.md
+      - assets/**
+      - tools/**
+      - .github/workflows/profile-quality.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - name: Verify profile source and local assets
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          import xml.etree.ElementTree as ET
+          readme = Path('README.md').read_text(encoding='utf-8')
+          # Only public web/profile source files. No direct personal email on pages.
+          public_pages = [Path('README.md'), *Path('.').rglob('*.html'), *Path('.').rglob('*.svg')]
+          email_pattern = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+          for public_file in public_pages:
+              if 'node_modules' in public_file.parts:
+                  continue
+              page_text = public_file.read_text(encoding='utf-8')
+              assert not email_pattern.search(page_text), f'Public email address in {public_file}'
+              assert 'mailto:' not in page_text.lower(), f'Public mailto address in {public_file}'
+          print('Public HTML, SVG and README contact privacy checks passed')
+          assert 'VISHWAS.EXE UNIFIED THEME START' in readme
+          assert 'Vishwas Aithal' in readme
+          assert not any(c in readme for c in (chr(0x2013), chr(0x2014), chr(0x2015))), 'Long dash punctuation found in profile README'
+          assert not any(c in Path('index.html').read_text(encoding='utf-8') for c in (chr(0x2013), chr(0x2014), chr(0x2015))), 'Long dash punctuation found on homepage'
+          assert '<a id="vx-projects"></a>' in readme
+          assert '<a id="vx-museum"></a>' in readme
+          assert 'Six original interactive Product Lab apps' not in readme
+          assert not Path('labs').exists(), 'Retired standalone applications must not return'
+          assert Path('assets/brand/vishwas-exe-main.svg').is_file()
+          assert 'https://github.com/vishwasaithalz' in readme
+          for path in re.findall(r'(?:src|href)="(assets/[^"]+)"', readme):
+              if path.startswith("assets/arcade-gifs/"):
+                  # GIFs are generated and checked in the dedicated Arcade workflow.
+                  assert Path("scripts/generate-karma-arcade-gifs.py").is_file()
+                  assert Path(path).name in {
+                      "logsentry.gif", "recon-lite.gif", "automation-lab.gif",
+                      "cyberplayground.gif", "yyyh.gif", "karma-ops.gif",
+                  }
+                  continue
+              assert Path(path).is_file(), f"Missing local asset: {path}"
+          for path in [*Path('assets').glob('*.svg'), *Path('assets/brand').glob('*.svg')]:
+              ET.parse(path)
+          assert 'visitor-badge' not in readme.lower()
+          print('Profile README and SVG checks passed')
+          PY
+      - name: Compile public metrics utility
+        run: python -m py_compile tools/github_public_metrics.py
