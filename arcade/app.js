@@ -220,8 +220,11 @@ function steer(key){const v={up:{x:0,y:-1},down:{x:0,y:1},left:{x:-1,y:0},right:
 $("#start-game").addEventListener("click",startGame);
 $("#pause-game").addEventListener("click",()=>{if(!running)return;paused=!paused;$("#game-status").textContent=paused?"PAUSED":"RUNNING";paint();});
 all("[data-dir]").forEach(button=>button.addEventListener("click",()=>steer(button.dataset.dir)));
-document.addEventListener("keydown",e=>{if($("#snake").hidden||e.target.matches("input,textarea"))return;const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right",w:"up",s:"down",a:"left",d:"right"};if(map[e.key]){e.preventDefault();steer(map[e.key]);}if(e.key===" "){e.preventDefault();$("#pause-game").click();}});
-document.addEventListener("visibilitychange",()=>{if(document.hidden&&running&&!paused){paused=true;$("#game-status").textContent="PAUSED";paint();}});
+document.addEventListener("keydown",e=>{if($("#snake").hidden||e.defaultPrevented||e.ctrlKey||e.metaKey||e.altKey||e.target.closest?.("input,textarea,select,[contenteditable]"))return;const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right",w:"up",s:"down",a:"left",d:"right"};if(map[e.key]){e.preventDefault();steer(map[e.key]);}if(e.key===" "&&!e.repeat&&!e.target.closest?.("button,a,[role=button]")){e.preventDefault();$("#pause-game").click();}});
+function pauseSnakeWhenInactive(){if(running&&!paused){paused=true;$("#game-status").textContent="PAUSED";paint();}}
+document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseSnakeWhenInactive();});
+window.addEventListener("blur",pauseSnakeWhenInactive);
+new MutationObserver(()=>{if($("#snake").hidden)pauseSnakeWhenInactive();}).observe($("#snake"),{attributes:true,attributeFilter:["hidden"]});
 snake=[{x:9,y:10},{x:8,y:10},{x:7,y:10}];paint();refreshScores();
 
 let previous=-1;
