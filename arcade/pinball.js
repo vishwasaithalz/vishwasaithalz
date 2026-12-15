@@ -1,5 +1,5 @@
 "use strict";
-/* KARMA Arcade 3.0 | Original, deterministic pinball physics. No external APIs or telemetry. */
+/* Retro Arcade 3.0 | Original, deterministic pinball physics. No external APIs or telemetry. */
 (() => {
   const canvas = document.querySelector("#pinball-canvas");
   if (!canvas) return;
@@ -29,12 +29,11 @@
     scoreElement.textContent=String(score).padStart(5,"0");
     livesElement.textContent=String(lives);
     statusElement.textContent=state.toUpperCase();
-    launchButton.textContent=state==="paused"?"▶ RESUME":ball.live?"● BALL IN PLAY":"🚀 LAUNCH";
+    launchButton.textContent=ball.live?"● BALL IN PLAY":"🚀 LAUNCH";
   }
   function reset() { score=0;lives=3;state="ready";hold={left:false,right:false};lastBumper=-1;sparks=[];resetBall();updateBoardText();draw(); }
   function play(){
     if (state==="over") reset();
-    if (state==="paused"){state="playing";updateBoardText();draw();return;}
     if (ball.live) return;
     ball.live=true;ball.vx=-105-Math.random()*75;ball.vy=-980;
     state="playing";updateBoardText();
@@ -164,11 +163,11 @@
   }
   function setFlip(side,isDown){hold[side]=isDown;draw();}
   document.addEventListener("keydown",event=>{
-    if(document.querySelector("#pinball").hidden||event.defaultPrevented||event.ctrlKey||event.metaKey||event.altKey||event.target.closest?.("input,textarea,select,[contenteditable]"))return;
+    if(document.querySelector("#pinball").hidden||event.target.matches("input,textarea"))return;
     const key=event.key.toLowerCase();
     if(key==="arrowleft"||key==="a"){event.preventDefault();setFlip("left",true);}
     if(key==="arrowright"||key==="d"){event.preventDefault();setFlip("right",true);}
-    if(key===" "&&!event.target.closest?.("button,a,[role=button]")){event.preventDefault();if(!event.repeat)play();}
+    if(key===" "){event.preventDefault();if(!event.repeat)play();}
     if(key==="p"&&!event.repeat)pause();
   });
   document.addEventListener("keyup",event=>{const key=event.key.toLowerCase();if(["a","arrowleft"].includes(key))setFlip("left",false);if(["d","arrowright"].includes(key))setFlip("right",false);});
@@ -180,10 +179,6 @@
   launchButton.addEventListener("click",play);
   resetButton.addEventListener("click",reset);
   pauseButton.addEventListener("click",pause);
-  function pauseWhenInactive(){hold.left=false;hold.right=false;if(state==="playing"){state="paused";updateBoardText();draw();}}
-  document.addEventListener("visibilitychange",()=>{if(document.hidden)pauseWhenInactive();});
-  window.addEventListener("blur",pauseWhenInactive);
-  const panel=document.querySelector("#pinball");
-  new MutationObserver(()=>{if(panel.hidden)pauseWhenInactive();}).observe(panel,{attributes:true,attributeFilter:["hidden"]});
+  document.addEventListener("visibilitychange",()=>{if(document.hidden&&state==="playing"){state="paused";hold.left=false;hold.right=false;updateBoardText();}});
   reset();requestAnimationFrame(frame);
 })();
