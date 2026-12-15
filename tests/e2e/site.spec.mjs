@@ -173,7 +173,12 @@ test('UHD workstation keeps project links and controls inside viewport',async({p
  await page.goto(base+'/overload/');
  await expect(page.locator('.vx-workbench')).toBeVisible();
  const workstationBounds=await page.locator('.vx-workbench').boundingBox();
- expect(workstationBounds.width).toBeGreaterThan(3000);
+ // The approved Memory OS skin deliberately caps the content at 1440 CSS px.
+ expect(workstationBounds.width).toBeGreaterThan(1000);
+ expect(workstationBounds.width).toBeLessThanOrEqual(1440);
+ expect(workstationBounds.x).toBeGreaterThanOrEqual(0);
+ expect(workstationBounds.x+workstationBounds.width).toBeLessThanOrEqual(3840);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await expect(page.locator('#vx-focus-toggle')).toBeVisible();
  await expect(page.locator('.vx-explorer-list a')).toHaveCount(4);
  await expect(page.locator('.vx-v2-keyboard')).toBeVisible();
@@ -181,7 +186,11 @@ test('UHD workstation keeps project links and controls inside viewport',async({p
  await page.goto(base+'/museum/');
  await expect(page.locator('#vx-folder-buttons button')).toHaveCount(8);
  const archiveBounds=await page.locator('.vx-archive-foyer').boundingBox();
- expect(archiveBounds.width).toBeGreaterThan(3000);
+ expect(archiveBounds.width).toBeGreaterThan(1000);
+ expect(archiveBounds.width).toBeLessThanOrEqual(1440);
+ expect(archiveBounds.x).toBeGreaterThanOrEqual(0);
+ expect(archiveBounds.x+archiveBounds.width).toBeLessThanOrEqual(3840);
+ expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);
  await expect(page.locator('[data-vx-drawer]')).toHaveCount(4);
  await page.screenshot({path:'qa-screenshots/museum-4k.png',animations:'disabled'});
 });
@@ -268,4 +277,31 @@ test('Museum archive card interior remains legible',async({page})=>{
  await expect(card.locator('h3')).toHaveCSS('color','rgb(23, 66, 130)');
  await expect(card.locator('.open-item')).toHaveCSS('background-color','rgb(248, 250, 249)');
  await expect(card.locator('p')).toHaveCSS('color','rgb(52, 78, 90)');
+});
+
+test('Arcade games pause on hidden panels and resume with native controls',async({page})=>{
+ await page.goto(base+'/arcade/');
+ await page.locator('[data-tab="snake"]').click();
+ await page.locator('#start-game').click();
+ await expect(page.locator('#game-status')).toHaveText('RUNNING');
+ await page.locator('[data-tab="terminal"]').click();
+ await expect(page.locator('#game-status')).toHaveText('PAUSED');
+ await page.locator('[data-tab="snake"]').click();
+ await page.locator('#pause-game').focus();
+ await page.keyboard.press('Space');
+ await expect(page.locator('#game-status')).toHaveText('RUNNING');
+ await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
+ await expect(page.locator('#game-status')).toHaveText('PAUSED');
+ await page.locator('[data-tab="pinball"]').click();
+ await page.locator('#pinball-launch').click();
+ await expect(page.locator('#pinball-status')).toHaveText('PLAYING');
+ await page.locator('[data-tab="chat"]').click();
+ await expect(page.locator('#pinball-status')).toHaveText('PAUSED');
+ await page.locator('[data-tab="pinball"]').click();
+ await expect(page.locator('#pinball-launch')).toContainText('RESUME');
+ await page.locator('#pinball-launch').click();
+ await expect(page.locator('#pinball-status')).toHaveText('PLAYING');
+ await page.evaluate(()=>window.dispatchEvent(new Event('blur')));
+ await expect(page.locator('#pinball-status')).toHaveText('PAUSED');
+ await page.screenshot({path:'qa-screenshots/arcade-game-controls.png',animations:'disabled'});
 });
