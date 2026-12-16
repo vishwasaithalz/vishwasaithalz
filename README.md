@@ -30,12 +30,12 @@ I work on defensive security tooling, API design, and reproducible automation. H
 | Project | Engineering evidence | Source |
 | :-- | :-- | :-- |
 | **LogSentry** | Python, offline Windows event triage, synthetic test fixtures, explicit investigation limits | [Source](https://github.com/vishwasaithalz/LogSentry) · [Real CLI demo](https://github.com/vishwasaithalz/LogSentry#real-logsentry-cli-demonstration) |
-| **Flagship API** | Node.js HTTP service, request validation, consistent errors, integration tests | [Source](https://github.com/vishwasaithalz/flagship-api) · [Real HTTP demo](https://github.com/vishwasaithalz/flagship-api#working-api-demo) |
+| **CyberPlayground** | Browser-based defensive security education with fictional scenarios and safe learning labs | [Source](https://github.com/vishwasaithalz/CyberPlayground) |
 | **AI Automation Lab** | Local mock-based automation, workflows, reproducible experiments and the active AI Video Lab plan | [Source](https://github.com/vishwasaithalz/AI-Automation-Lab) · [Real workflow demo](https://github.com/vishwasaithalz/AI-Automation-Lab#real-automation-cli-demonstration) |
 
-**Evidence:** Each showcase README now contains a GIF generated from actual local program output with passing GitHub Actions tests. The automation demo explicitly uses a mock provider, not live model inference.
+**Evidence:** Public source and documented demos are available for review. The automation demo explicitly uses a mock provider, not live model inference.
 
-**Other work:** [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) · [Recon Lite](https://github.com/vishwasaithalz/recon-lite) · [YinYangYoHackers](https://yinyangyohackers.blogspot.com/). These remain accessible without competing for the three primary showcase slots.
+**Other work:** [Public learning archive](https://yinyangyohackers.blogspot.com/) · [YinYangYoHackers legacy source](https://github.com/vishwasaithalz/YinYangYo-Legacy-Blog).
 
 <p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/"><img src="assets/brand/vishwas-boot.gif" width="100%" alt="Original animated CRT boot sequence, from early Windows through Blogger to Vishwas Aithal’s engineering workspace. Open the interactive BOOTDISK computer." /></a></p>
 <p align="center"><sub><strong>▶ BOOT REPLAY</strong> · The animation plays in the profile; interactive era controls, original games and the terminal open on GitHub Pages.</sub></p>
@@ -46,7 +46,7 @@ I work on defensive security tooling, API design, and reproducible automation. H
 
 <p align="center">
 <a href="https://github.com/vishwasaithalz?tab=repositories"><img src="assets/amber-readme/nav-code.svg" width="23%" alt="Explore GitHub source code" /></a>
-<a href="https://yyyh-phi.vercel.app"><img src="assets/amber-readme/nav-yyyh.svg" width="23%" alt="Visit YinYangYoHackers" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/nav-yyyh.svg" width="23%" alt="Visit YinYangYoHackers" /></a>
 <a href="https://www.linkedin.com/in/vishwas-aithal"><img src="assets/amber-readme/nav-linkedin.svg" width="23%" alt="Visit LinkedIn" /></a>
 <a href="https://www.youtube.com/@vishwasaithalz"><img src="assets/amber-readme/nav-youtube.svg" width="23%" alt="Visit YouTube" /></a>
 </p>
@@ -115,7 +115,7 @@ Still curious. Still building. Still pressing every button.
 
 **My personality settings:** a little Dexter's Laboratory, a little old-school PC repair shop, a lot of late-night tinkering. I like tech that feels alive, but I still want the code to be understandable, the demos to be real and the security work to be authorized.
 
-<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/memory/"><strong>💾 BOOT MEMORY OS</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake"><strong>▶ OPEN ARCADE</strong></a> &nbsp;·&nbsp; <a href="https://yyyh-phi.vercel.app"><strong>🌐 OPEN THE BLOG ERA</strong></a> &nbsp;·&nbsp; <a href="https://github.com/vishwasaithalz?tab=repositories"><strong>📁 OPEN PROJECTS</strong></a></p>
+<p align="center"><a href="https://vishwasaithalz.github.io/vishwasaithalz/memory/"><strong>💾 BOOT MEMORY OS</strong></a> &nbsp;·&nbsp; <a href="https://vishwasaithalz.github.io/vishwasaithalz/arcade/#snake"><strong>▶ OPEN ARCADE</strong></a> &nbsp;·&nbsp; <a href="https://yinyangyohackers.blogspot.com/"><strong>🌐 OPEN THE BLOG ERA</strong></a> &nbsp;·&nbsp; <a href="https://github.com/vishwasaithalz?tab=repositories"><strong>📁 OPEN PROJECTS</strong></a></p>
 
 ---
 
@@ -131,7 +131,7 @@ The three engineering showcase repos appear above. Open this archive to explore 
 <a href="https://recon-lite.vercel.app"><img src="assets/amber-readme/tiles-recon-lite.svg" width="48%" alt="Recon Lite, open public security signals demo" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/amber-readme/tiles-automation-lab.svg" width="48%" alt="AI Automation Lab, open reproducible workflow project" /></a>
 <a href="https://cyber-playground-nu.vercel.app"><img src="assets/amber-readme/tiles-cyberplayground.svg" width="48%" alt="CyberPlayground, open safe interactive security learning labs" /></a>
-<a href="https://yyyh-phi.vercel.app"><img src="assets/amber-readme/tiles-yyyh.svg" width="48%" alt="YinYangYoHackers, open the public learning site" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/amber-readme/tiles-yyyh.svg" width="48%" alt="YinYangYoHackers, open the public learning site" /></a>
 <img src="assets/amber-readme/tiles-karma-ops.svg" width="48%" alt="Illustrated retro engineering workshop" />
 </p>\n\n</details>
 
@@ -141,10 +141,10 @@ The three engineering showcase repos appear above. Open this archive to explore 
 | Project | Scope | Evidence |
 | :-- | :-- | :-- |
 | [LogSentry](https://github.com/vishwasaithalz/LogSentry) | Imported Windows security event analysis | Python CLI, synthetic fixtures, explicit investigation limits |
-| [Recon Lite](https://github.com/vishwasaithalz/recon-lite) | HTTP security-header and response analysis | [Public Signal Room demo](https://recon-lite.vercel.app) |
+| [Public Signal Room demo](https://recon-lite.vercel.app) | HTTP security-header and response analysis | Public demo only |
 | [AI Automation Lab](https://github.com/vishwasaithalz/AI-Automation-Lab) | Provider-neutral workflow experiments | Deterministic local mock examples |
 | [CyberPlayground](https://github.com/vishwasaithalz/CyberPlayground) | Browser-based security education | [Public learning labs](https://cyber-playground-nu.vercel.app) |
-| [YinYangYoHackers](https://github.com/vishwasaithalz/YYYH) | Cybersecurity learning and technology publishing | [Public website](https://yyyh-phi.vercel.app) |
+| [YinYangYoHackers](https://yinyangyohackers.blogspot.com/) | Cybersecurity learning and technology publishing | [Public website](https://yinyangyohackers.blogspot.com/) |
 
 Public homepages were inspected in a browser on 2026-11-06. A working landing page does not certify every feature. LogSentry and AI Automation Lab have local CLI or mock examples, not a claimed hosted equivalent.
 </details>
@@ -315,7 +315,7 @@ python tools/github_public_metrics.py
 
 [Read the real metadata source](https://github.com/vishwasaithalz/vishwasaithalz/blob/main/tools/github_public_metrics.py) · [LogSentry investigation limits](https://github.com/vishwasaithalz/LogSentry/pull/2) · [All repositories](https://github.com/vishwasaithalz?tab=repositories)
 
-**More experiments:** [Flagship API](https://github.com/vishwasaithalz/flagship-api) · [Next.js Boilerplate](https://github.com/vishwasaithalz/nextjs-boilerplate) · [GitHub Actions](https://github.com/vishwasaithalz/vishwasaithalz/actions)
+**More engineering evidence:** [GitHub Actions](https://github.com/vishwasaithalz/vishwasaithalz/actions) · [Public repositories](https://github.com/vishwasaithalz?tab=repositories)
 
 </details>
 
@@ -342,7 +342,7 @@ python tools/github_public_metrics.py
 <a href="https://recon-lite.vercel.app"><img src="assets/arcade-gifs/recon-lite.gif" width="31%" alt="Recon Lite themed animation" /></a>
 <a href="https://github.com/vishwasaithalz/AI-Automation-Lab"><img src="assets/arcade-gifs/automation-lab.gif" width="31%" alt="Automation Lab themed animation" /></a>
 <a href="https://cyber-playground-nu.vercel.app"><img src="assets/arcade-gifs/cyberplayground.gif" width="31%" alt="CyberPlayground themed animation" /></a>
-<a href="https://yyyh-phi.vercel.app"><img src="assets/arcade-gifs/yyyh.gif" width="31%" alt="YinYangYoHackers themed animation" /></a>
+<a href="https://yinyangyohackers.blogspot.com/"><img src="assets/arcade-gifs/yyyh.gif" width="31%" alt="YinYangYoHackers themed animation" /></a>
 <img src="assets/arcade-gifs/karma-ops.gif" width="31%" alt="Portfolio workshop themed animation" />
 </p>
 
