@@ -2,7 +2,7 @@
 <title id="title">Public GitHub profile statistics and language breakdown</title>
 <desc id="desc">PUBLIC REPOSITORIES: 5. FOLLOWERS: 0. PUBLIC STARS: 0. PUBLIC FORKS: 0. Language percentages are calculated from bytes reported by GitHub for owned public repositories.</desc>
 <rect width="1000" height="286" rx="18" fill="#0b1120"/>
-<text x="24" y="15" fill="#58d8e8" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">PUBLIC PROFILE SNAPSHOT · 2026-12-16</text>
+<text x="24" y="15" fill="#58d8e8" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.5">PUBLIC PROFILE SNAPSHOT · 2026-12-21</text>
 <g><rect x="24" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
   <text x="40" y="48" fill="#91a4bd" font-family="Arial,sans-serif" font-size="10" letter-spacing="1">PUBLIC REPOSITORIES</text>
   <text x="40" y="88" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="31" font-weight="700">5</text></g><g><rect x="268" y="22" width="226" height="86" rx="12" fill="#111827" stroke="#263449"/>
@@ -15,19 +15,19 @@
 <text x="24" y="145" fill="#f4f7fb" font-family="Arial,sans-serif" font-size="14" font-weight="700">PUBLIC REPOSITORY LANGUAGE BREAKDOWN</text>
 <rect x="24" y="177" width="952" height="12" rx="6" fill="#263449"/>
 <clipPath id="barClip"><rect x="24" y="177" width="952" height="12" rx="6"/></clipPath>
-<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="379.21" height="12" fill="#e34f26"/><rect x="403.21" y="177" width="238.45" height="12" fill="#d8b52b"/><rect x="641.66" y="177" width="230.40" height="12" fill="#3776ab"/><rect x="872.05" y="177" width="62.19" height="12" fill="#663399"/><rect x="934.24" y="177" width="27.78" height="12" fill="#3178c6"/><rect x="962.03" y="177" width="13.97" height="12" fill="#8b9bb4"/></g>
+<g clip-path="url(#barClip)"><rect x="24.00" y="177" width="377.18" height="12" fill="#e34f26"/><rect x="401.18" y="177" width="251.01" height="12" fill="#d8b52b"/><rect x="652.19" y="177" width="224.81" height="12" fill="#3776ab"/><rect x="877.00" y="177" width="59.23" height="12" fill="#663399"/><rect x="936.23" y="177" width="26.46" height="12" fill="#3178c6"/><rect x="962.69" y="177" width="13.31" height="12" fill="#8b9bb4"/></g>
 <circle cx="26" cy="218" r="5" fill="#e34f26"/>
   <text x="39" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">HTML</text>
-  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">39.8%</text><circle cx="346" cy="218" r="5" fill="#d8b52b"/>
+  <text x="146" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">39.6%</text><circle cx="346" cy="218" r="5" fill="#d8b52b"/>
   <text x="359" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
-  <text x="466" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">25.0%</text><circle cx="666" cy="218" r="5" fill="#3776ab"/>
+  <text x="466" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">26.4%</text><circle cx="666" cy="218" r="5" fill="#3776ab"/>
   <text x="679" y="222" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">Python</text>
-  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">24.2%</text><circle cx="26" cy="245" r="5" fill="#663399"/>
+  <text x="786" y="222" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">23.6%</text><circle cx="26" cy="245" r="5" fill="#663399"/>
   <text x="39" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">CSS</text>
-  <text x="146" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">6.5%</text><circle cx="346" cy="245" r="5" fill="#3178c6"/>
+  <text x="146" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">6.2%</text><circle cx="346" cy="245" r="5" fill="#3178c6"/>
   <text x="359" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">TypeScript</text>
-  <text x="466" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">2.9%</text><circle cx="666" cy="245" r="5" fill="#8b9bb4"/>
+  <text x="466" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">2.8%</text><circle cx="666" cy="245" r="5" fill="#8b9bb4"/>
   <text x="679" y="249" fill="#e5edf7" font-family="Arial,sans-serif" font-size="12">PowerShell</text>
-  <text x="786" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">1.5%</text>
+  <text x="786" y="249" fill="#91a4bd" font-family="Arial,sans-serif" font-size="11">1.4%</text>
 <text x="976" y="274" text-anchor="end" fill="#71839b" font-family="Arial,sans-serif" font-size="9">Source: GitHub REST API · Public repositories only</text>
 </svg>
